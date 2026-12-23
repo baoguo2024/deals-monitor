@@ -87,7 +87,9 @@ def run_monitor(
     max_notify = int(settings.get("max_items_per_notification", 12))
 
     state = _load_json(STATE_PATH, {"github_repos": {}, "rss_feeds": {}, "web_watches": {}})
+    prev_state_serialized = json.dumps(state, ensure_ascii=False, sort_keys=True)
     history = _load_json(HISTORY_PATH, [])
+    prev_history_serialized = json.dumps(history, ensure_ascii=False, sort_keys=True)
 
     notify_items: list[dict[str, Any]] = []
     history_additions: list[dict[str, Any]] = []
@@ -149,15 +151,28 @@ def run_monitor(
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     merged_history = _merge_history(history_additions, history, max_items=max_history)
+    state_changed = json.dumps(state, ensure_ascii=False, sort_keys=True) != prev_state_serialized
+    history_changed = (
+        json.dumps(merged_history, ensure_ascii=False, sort_keys=True) != prev_history_serialized
+    )
 
     if dry_run:
-        print(f"[dry-run] notify_items={len(notify_items)}, total_history={len(merged_history)}, errors={len(errors)}")
+        print(
+            f"[dry-run] notify_items={len(notify_items)}, total_history={len(merged_history)}, "
+            f"state_changed={state_changed}, history_changed={history_changed}, errors={len(errors)}"
+        )
         return 0
 
-    _save_json(STATE_PATH, state)
-    _save_json(HISTORY_PATH, merged_history)
-    update_readme(README_PATH, merged_history, updated_at=now_iso)
-    write_rss_feed(FEED_PATH, merged_history)
+    if state_changed or not STATE_PATH.exists():
+        _save_json(STATE_PATH, state)
+    if history_changed or not HISTORY_PATH.exists():
+        _save_json(HISTORY_PATH, merged_history)
+        update_readme(README_PATH, merged_history, updated_at=now_iso)
+        write_rss_feed(FEED_PATH, merged_history)
+    elif not FEED_PATH.exists():
+        write_rss_feed(FEED_PATH, merged_history)
+    else:
+        print("[summary] No new deals or state changes; skipping README/feed rewrite.")
 
     if notify_items and not no_notify:
         dispatch_notifications(notify_items, max_items=max_notify)

@@ -1,5 +1,35 @@
 [
   {
+    "id": "gh-free-llm-api-hub:de1fdbbba50995276d1c50646bb3dbe57d30d9fe",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "AI 免费额度",
+    "title": "Merge pull request #1515 from pacocartones/data/groq-limits",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/de1fdbbba50995276d1c50646bb3dbe57d30d9fe",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`de1fdbb`) | 新增链接: https://console.groq.com/docs/rate-limits",
+    "published_at": "2026-12-23T04:36:30Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:185c05ab5dcf80b7317cab1f95aa6b8fd261d27d",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "AI 免费额度",
+    "title": "chore(generated): regenerate derived files for 536b9dd",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/185c05ab5dcf80b7317cab1f95aa6b8fd261d27d",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`185c05a`) | 新增链接: https://docs.cohere.com/docs/rate-limits, https://freellmapihub.com/p/cohere, https://freellmapihub.com/collections/openai-compatible",
+    "published_at": "2026-12-23T04:34:57Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:536b9dd34b3f49675621481fccedab312ffc8bc4",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "AI 免费额度",
+    "title": "Merge pull request #1513 from pacocartones/data/reverify-december",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/536b9dd34b3f49675621481fccedab312ffc8bc4",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`536b9dd`) | 新增链接: https://developers.cloudflare.com/workers-ai/platform/limits/, https://developers.cloudflare.com/fundamentals/account/create-account/, https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "published_at": "2026-12-23T04:32:46Z"
+  },
+  {
     "id": "gh-free-llm-api-hub:c93dc3f8aa06885874d552a84b1f50b60c0212d7",
     "source_id": "gh-free-llm-api-hub",
     "source_name": "Free LLM API Hub",

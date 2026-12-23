@@ -14,10 +14,13 @@
 ## 最新监控动态
 
 <!-- DEALS:START -->
-> 最后自动更新（UTC）：`2026-12-23T04:28:39Z` · 共记录 `14` 条动态
+> 最后自动更新（UTC）：`2026-12-23T04:37:03Z` · 共记录 `17` 条动态
 
 | 分类 | 来源 | 标题 / 变动摘要 | 时间 |
 | :--- | :--- | :--- | :--- |
+| AI 免费额度 | Free LLM API Hub | [Merge pull request #1515 from pacocartones/data/groq-limits](https://github.com/pacocartones/free-llm-api-hub/commit/de1fdbbba50995276d1c50646bb3dbe57d30d9fe)<br><sub>仓库 `pacocartones/free-llm-api-hub` 更新 (`de1fdbb`) \| 新增链接: https://console.groq.com/docs/rate-limits</sub> | 2026-12-23 04:36 |
+| AI 免费额度 | Free LLM API Hub | [chore(generated): regenerate derived files for 536b9dd](https://github.com/pacocartones/free-llm-api-hub/commit/185c05ab5dcf80b7317cab1f95aa6b8fd261d27d)<br><sub>仓库 `pacocartones/free-llm-api-hub` 更新 (`185c05a`) \| 新增链接: https://docs.cohere.com/docs/rate-limits,</sub> | 2026-12-23 04:34 |
+| AI 免费额度 | Free LLM API Hub | [Merge pull request #1513 from pacocartones/data/reverify-december](https://github.com/pacocartones/free-llm-api-hub/commit/536b9dd34b3f49675621481fccedab312ffc8bc4)<br><sub>仓库 `pacocartones/free-llm-api-hub` 更新 (`536b9dd`) \| 新增链接: https://developers.cloudflare.com/workers</sub> | 2026-12-23 04:32 |
 | AI 免费额度 | Free LLM API Hub | [Merge pull request #1506 from pacocartones/test/pdf-text-exact](https://github.com/pacocartones/free-llm-api-hub/commit/c93dc3f8aa06885874d552a84b1f50b60c0212d7)<br><sub>仓库 `pacocartones/free-llm-api-hub` 更新 (`c93dc3f`)</sub> | 2026-12-23 02:21 |
 | App Store 限免 | App Store 限免/降价 (国区) | [Bass Modes Symmetry School](https://appstore-discounts.eyelly.me/cn/441142802?lang=zh-CN)<br><sub>价格: ¥118.00 → ¥68.00</sub> | 2026-12-23 01:03 |
 | App Store 限免 | App Store Discounts (美区) | [Bass Modes Symmetry School](https://appstore-discounts.eyelly.me/us/441142802?lang=en)<br><sub>Price: $16.99 → $9.99</sub> | 2026-12-23 01:03 |

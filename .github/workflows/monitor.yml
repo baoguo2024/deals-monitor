@@ -2,8 +2,8 @@ name: Deals Monitor
 
 on:
   schedule:
-    # Run every 4 hours (UTC)
-    - cron: "15 */4 * * *"
+    # Run every 30 minutes (offset from :00/:30 to reduce GitHub cron queue delay)
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       test_notify:

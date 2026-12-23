@@ -4,7 +4,31 @@
     <title>Deals Monitor - AI / 开发资源 / 限免与优惠监控</title>
     <link>https://github.com/baoguo2024/deals-monitor</link>
     <description>自动追踪免费 AI 模型额度、开发者免费资源、App Store 限免以及自定义优惠网页变动。</description>
-    <lastBuildDate>Wed, 23 Dec 2026 04:28:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:37:03 +0000</lastBuildDate>
+    <item>
+      <title>[AI 免费额度] Merge pull request #1515 from pacocartones/data/groq-limits</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/de1fdbbba50995276d1c50646bb3dbe57d30d9fe</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:de1fdbbba50995276d1c50646bb3dbe57d30d9fe</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`de1fdbb`) | 新增链接: https://console.groq.com/docs/rate-limits</description>
+      <pubDate>2026-12-23T04:36:30Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] chore(generated): regenerate derived files for 536b9dd</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/185c05ab5dcf80b7317cab1f95aa6b8fd261d27d</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:185c05ab5dcf80b7317cab1f95aa6b8fd261d27d</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`185c05a`) | 新增链接: https://docs.cohere.com/docs/rate-limits, https://freellmapihub.com/p/cohere, https://freellmapihub.com/collections/openai-compatible</description>
+      <pubDate>2026-12-23T04:34:57Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] Merge pull request #1513 from pacocartones/data/reverify-december</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/536b9dd34b3f49675621481fccedab312ffc8bc4</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:536b9dd34b3f49675621481fccedab312ffc8bc4</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`536b9dd`) | 新增链接: https://developers.cloudflare.com/workers-ai/platform/limits/, https://developers.cloudflare.com/fundamentals/account/create-account/, https://developers.cloudflare.com/workers-ai/platform/pricing/</description>
+      <pubDate>2026-12-23T04:32:46Z</pubDate>
+    </item>
     <item>
       <title>[AI 免费额度] Merge pull request #1506 from pacocartones/test/pdf-text-exact</title>
       <link>https://github.com/pacocartones/free-llm-api-hub/commit/c93dc3f8aa06885874d552a84b1f50b60c0212d7</link>

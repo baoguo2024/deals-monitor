@@ -9,8 +9,11 @@
       ]
     },
     "gh-free-llm-api-hub": {
-      "last_sha": "18fe7305ef968bcb10d6b7fa3546816ac37e4936",
+      "last_sha": "de1fdbbba50995276d1c50646bb3dbe57d30d9fe",
       "seen_shas": [
+        "de1fdbbba50995276d1c50646bb3dbe57d30d9fe",
+        "185c05ab5dcf80b7317cab1f95aa6b8fd261d27d",
+        "536b9dd34b3f49675621481fccedab312ffc8bc4",
         "18fe7305ef968bcb10d6b7fa3546816ac37e4936",
         "af117b8292a52f1ddf4b84392c0a21985840c755",
         "c93dc3f8aa06885874d552a84b1f50b60c0212d7"

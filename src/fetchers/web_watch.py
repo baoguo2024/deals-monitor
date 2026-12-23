@@ -117,6 +117,9 @@ def check_web_watch(
     content_hash = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    if prev_state and prev_state.get("hash") == content_hash:
+        return [], [], prev_state
+
     # Store a compact snapshot (up to 400 lines) for future diff summaries.
     snapshot_lines = lines[:400]
     new_state = {
@@ -126,9 +129,6 @@ def check_web_watch(
     }
 
     if not prev_state or not prev_state.get("hash"):
-        return [], [], new_state
-
-    if prev_state.get("hash") == content_hash:
         return [], [], new_state
 
     old_lines = prev_state.get("lines") or []
