@@ -75,17 +75,17 @@
   "web_watches": {
     "web-google-ai-connect": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checked_at": "2026-12-23T04:27:02Z",
+      "checked_at": "2026-12-23T04:28:39Z",
       "lines": []
     },
     "web-google-ai-plans": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checked_at": "2026-12-23T04:27:03Z",
+      "checked_at": "2026-12-23T04:28:39Z",
       "lines": []
     },
     "web-opencode-go": {
       "hash": "c8da9d4fd7f0a1fe5fd73a4b01d468a70fc7551b652514b459f12fd02d0fb15e",
-      "checked_at": "2026-12-23T04:27:03Z",
+      "checked_at": "2026-12-23T04:28:39Z",
       "lines": [
         "Skip to content",
         "Docs",
