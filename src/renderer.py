@@ -286,6 +286,13 @@ def write_html_dashboard(
       color: var(--accent);
       font-weight: 600;
     }}
+    .badge-first-party {{
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--green);
+      font-weight: 600;
+    }}
     .source {{
       padding: 2px 8px;
       border-radius: 6px;
@@ -427,10 +434,14 @@ def write_html_dashboard(
         .map(item => {{
           const ts = (item.published_at || "").slice(0, 16).replace("T", " ");
           const safeUrl = /^https?:\\/\\//i.test(item.url || "") ? escapeHtml(item.url) : "#";
+          const originBadge = item.origin === "first-party"
+            ? '<span class="badge-first-party">First-Party</span>'
+            : "";
           return `
             <article class="card">
               <div class="meta">
                 <span class="badge">${{escapeHtml(item.category || "Deal")}}</span>
+                ${{originBadge}}
                 <span class="source">${{escapeHtml(item.source_name || "")}}</span>
                 <span>${{escapeHtml(ts)}}</span>
               </div>

@@ -171,10 +171,11 @@ def check_rss_feed(
                 "id": f"{source['id']}:{hashlib.sha256(eid.encode('utf-8')).hexdigest()[:16]}",
                 "source_id": source["id"],
                 "source_name": source["name"],
-                "category": source.get("category", "RSS 订阅"),
+                "category": source.get("category", "RSS Feed"),
+                "origin": source.get("origin", "first-party"),
                 "title": entry["title"][:180],
                 "url": entry["url"] or source["url"],
-                "summary": entry["summary"] or f"来自 {source['name']}",
+                "summary": entry["summary"] or f"From {source['name']}",
                 "published_at": entry["published_at"],
             }
         )

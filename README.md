@@ -24,11 +24,13 @@ Developers and indie builders constantly track free LLM API tiers, cloud free qu
 
 **Deals Monitor** runs completely serverless on **GitHub Actions** using only the **Python standard library** (`0` third-party dependencies):
 
-- **4 Built-in Monitoring Engines**
+- **6 Built-in Monitoring Engines (17 First-Party Sources + 7 Community Lists)**
+  - **First-Party Free Model APIs**: Directly queries **OpenRouter** (`/api/v1/models`) and **OpenCode Go** (`/inference/go/v1/models`) official APIs for newly added `$0` free models.
+  - **First-Party Apple iTunes Lookup API**: Directly polls Apple's official pricing API across US / CN regions and alerts immediately on price drops or freebies.
+  - **Official Pricing & Changelog Diff Watcher**: Monitors official pricing/docs pages of Google Gemini, OpenAI Codex, OpenAI OSS Fund, Anthropic Claude, DeepSeek, Cloudflare Workers, and OpenCode Go.
+  - **Official & Community RSS / Atom Feeds**: Tracks OpenAI News, GitHub Changelog, Hugging Face Blog, and App Store discounts with keyword filters.
   - **GitHub Intelligence Repos**: Tracks new commits and newly added URLs in active free-resource repos (auto-filters `dependabot` / `renovate` noise).
-  - **RSS / Atom Feeds**: Tracks App Store discounts, official changelogs, and RSSHub feeds with keyword include/exclude rules.
-  - **Web Page Diff Watcher**: Lightweight `changedetection`-style text hashing and readable line-level diffs for arbitrary pricing or promo pages.
-  - **Static Live Dashboard + RSS + JSON API**: Automatically publishes a searchable dark/light dashboard, `feed.xml`, and `latest_deals.json` to `gh-pages` — keeping your `main` branch commit history 100% clean.
+  - **Static Live Dashboard + RSS + JSON API**: Publishes a searchable dark/light dashboard (with `First-Party` badges), `feed.xml`, and `latest_deals.json` to `gh-pages` — keeping `main` 100% clean.
 - **7 Notification Channels Out of the Box**
   - Global: **Telegram**, **Discord**, **ntfy**, **Generic JSON Webhook** (for n8n / Make / custom bots)
   - China: **DingTalk (钉钉)**, **Feishu (飞书)**, **WeCom (企业微信)**
@@ -124,8 +126,8 @@ deals-monitor --help
 ## Roadmap
 
 - [x] `v0.1.0`: Zero-dependency core engine, `gh-pages` branch separation, static Live Dashboard, RSS/JSON outputs, 7 notification channels, CI workflow
-- [ ] `v0.2.0`: Telegram public channel & Reddit/Hacker News native fetchers + enhanced keyword rules
-- [ ] `v0.3.0`: Optional AI noise-reduction & deal summarizer (OpenAI-compatible APIs) + Docker image (GHCR)
+- [x] `v0.2.0`: First-party OpenRouter & OpenCode Go free-model API watchers, direct Apple iTunes Lookup price tracker, 17 official pricing/changelog/RSS sources, `First-Party` dashboard badges
+- [ ] `v0.3.0`: Telegram public channel & Reddit/Hacker News native fetchers + optional AI noise-reduction & deal summarizer (OpenAI-compatible APIs) + Docker image (GHCR)
 - [ ] `v0.4.0`: PyPI package release + MCP server mode for coding agents (OpenCode / Claude Code / Codex)
 
 ---

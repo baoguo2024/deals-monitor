@@ -6,9 +6,14 @@
 
 ## 核心特性
 
+- **17 个一手官方直抓源 + 7 个开源社区兜底源**：
+  - **一手免费大模型 API 直抓**：直连 OpenRouter、OpenCode Go 官方 Models API，上新 `$0` 免费模型第一时间发现；
+  - **苹果官方 iTunes API 直查**：直接向苹果官方接口查美区/国区 App 实时价格，降价或限免立刻告警；
+  - **各大 AI 与云厂商官方定价/更新日志直抓**：覆盖 Google Gemini、OpenAI Codex / OSS、Anthropic Claude、DeepSeek、Cloudflare Workers、GitHub Changelog、Hugging Face Blog；
+  - **开源情报库兜底**：同步追踪 `awesome-free-llm-apis`、`free-llm-api-hub`、`free-for-dev` 等高星开源清单。
 - **零第三方依赖**：纯 Python 3.10+ 标准库实现，启动快、免维护。
 - **代码与数据分支彻底隔离**：主分支 `main` 仅保存干净的源代码与配置，自动抓取的数据、RSS 与网页看板统一发布在 `gh-pages` 分支，**无变动时不产生空提交**。
-- **内置在线静态看板**：自动生成支持搜索、分类筛选、深浅色切换的 GitHub Pages 网页看板。
+- **内置在线静态看板**：自动生成支持搜索、分类筛选、`First-Party` 一手来源徽章、深浅色切换的 GitHub Pages 网页看板。
 - **7 大推送渠道开箱即用**：
   - 国内：**钉钉（支持加签）**、**飞书（支持签名校验）**、**企业微信**
   - 海外/通用：**Telegram**、**Discord**、**ntfy**、**通用 JSON Webhook**（可直接对接 n8n / Make）

@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from src.fetchers.appstore_api import check_appstore_watch
+from src.fetchers.free_models_api import check_free_models_api
 from src.fetchers.github_repos import check_github_repo
 from src.fetchers.rss_feeds import check_rss_feed
 from src.fetchers.web_watch import check_web_watch
@@ -95,7 +97,16 @@ def run_monitor(
     html_path = output_dir / "index.html"
     readme_path = output_dir / "README.md"
 
-    state = _load_json(state_path, {"github_repos": {}, "rss_feeds": {}, "web_watches": {}})
+    state = _load_json(
+        state_path,
+        {
+            "free_models_apis": {},
+            "appstore_watches": {},
+            "github_repos": {},
+            "rss_feeds": {},
+            "web_watches": {},
+        },
+    )
     prev_state_serialized = json.dumps(state, ensure_ascii=False, sort_keys=True)
     history = _load_json(history_path, [])
     prev_history_serialized = json.dumps(history, ensure_ascii=False, sort_keys=True)
@@ -104,6 +115,48 @@ def run_monitor(
     history_additions: list[dict[str, Any]] = []
     errors: list[str] = []
     enabled_sources = 0
+
+    for source in config.get("free_models_apis", []):
+        if not source.get("enabled", True):
+            continue
+        enabled_sources += 1
+        sid = source["id"]
+        try:
+            n_items, h_items, new_src_state = check_free_models_api(
+                source, state.setdefault("free_models_apis", {}).get(sid), timeout=timeout
+            )
+            state["free_models_apis"][sid] = new_src_state
+            notify_items.extend(n_items)
+            history_additions.extend(h_items)
+            print(
+                f"[models-api] {source['name']}: free={new_src_state.get('free_count', 0)}, "
+                f"+{len(n_items)} new, +{len(h_items)} recorded"
+            )
+        except Exception as exc:
+            msg = f"[models-api][error] {source['name']}: {exc}"
+            print(msg)
+            errors.append(msg)
+
+    for source in config.get("appstore_watches", []):
+        if not source.get("enabled", True):
+            continue
+        enabled_sources += 1
+        sid = source["id"]
+        try:
+            n_items, h_items, new_src_state = check_appstore_watch(
+                source, state.setdefault("appstore_watches", {}).get(sid), timeout=timeout
+            )
+            state["appstore_watches"][sid] = new_src_state
+            notify_items.extend(n_items)
+            history_additions.extend(h_items)
+            print(
+                f"[appstore-api] {source['name']}: tracked={len(new_src_state.get('prices', {}))}, "
+                f"+{len(n_items)} price drops"
+            )
+        except Exception as exc:
+            msg = f"[appstore-api][error] {source['name']}: {exc}"
+            print(msg)
+            errors.append(msg)
 
     for source in config.get("github_repos", []):
         if not source.get("enabled", True):

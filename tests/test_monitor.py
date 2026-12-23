@@ -7,6 +7,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from src.fetchers.appstore_api import parse_itunes_lookup
+from src.fetchers.free_models_api import (
+    parse_opencode_go_free_models,
+    parse_openrouter_free_models,
+)
 from src.fetchers.github_repos import _is_noisy_commit
 from src.fetchers.rss_feeds import parse_feed
 from src.fetchers.web_watch import extract_clean_lines, summarize_diff
@@ -29,15 +34,75 @@ class TestDealsMonitor(unittest.TestCase):
     def test_sources_config_is_valid(self) -> None:
         config_path = Path(__file__).resolve().parent.parent / "config" / "sources.json"
         data = json.loads(config_path.read_text(encoding="utf-8"))
-        self.assertIn("github_repos", data)
-        self.assertIn("rss_feeds", data)
-        self.assertIn("web_watches", data)
-        ids = [
-            s["id"]
-            for section in ("github_repos", "rss_feeds", "web_watches")
-            for s in data[section]
-        ]
+        sections = (
+            "free_models_apis",
+            "appstore_watches",
+            "github_repos",
+            "rss_feeds",
+            "web_watches",
+        )
+        for sec in sections:
+            self.assertIn(sec, data)
+        ids = [s["id"] for section in sections for s in data[section]]
         self.assertEqual(len(ids), len(set(ids)), "Source IDs must be unique")
+
+    def test_first_party_parsers(self) -> None:
+        or_models = parse_openrouter_free_models(
+            {
+                "data": [
+                    {
+                        "id": "demo/model-a:free",
+                        "name": "Demo Free Model",
+                        "context_length": 128000,
+                        "pricing": {"prompt": "0", "completion": "0"},
+                        "created": 1798000000,
+                    },
+                    {
+                        "id": "demo/paid",
+                        "name": "Paid Model",
+                        "pricing": {"prompt": "0.000001", "completion": "0.000002"},
+                    },
+                ]
+            }
+        )
+        self.assertEqual(len(or_models), 1)
+        self.assertEqual(or_models[0]["model_id"], "demo/model-a:free")
+
+        oc_models = parse_opencode_go_free_models(
+            {
+                "data": [
+                    {
+                        "id": "demo-free",
+                        "name": "Demo Go Free",
+                        "cost": {"text": {"input": {"price": 0}, "output": {"price": 0}}},
+                    },
+                    {
+                        "id": "demo-paid",
+                        "name": "Demo Go Paid",
+                        "cost": {"text": {"input": {"price": 1.5}, "output": {"price": 3.0}}},
+                    },
+                ]
+            }
+        )
+        self.assertEqual(len(oc_models), 1)
+        self.assertEqual(oc_models[0]["model_id"], "demo-free")
+
+        apple = parse_itunes_lookup(
+            {
+                "results": [
+                    {
+                        "trackId": 904237743,
+                        "trackName": "Things 3",
+                        "price": 9.99,
+                        "formattedPrice": "$9.99",
+                        "currency": "USD",
+                        "trackViewUrl": "https://apps.apple.com/us/app/id904237743",
+                    }
+                ]
+            }
+        )
+        self.assertIn("904237743", apple)
+        self.assertEqual(apple["904237743"]["price"], 9.99)
 
     def test_noisy_commit_filter(self) -> None:
         self.assertTrue(_is_noisy_commit("Merge pull request #10 from org/dependabot/npm/foo"))
