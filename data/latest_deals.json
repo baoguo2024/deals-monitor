@@ -1,5 +1,115 @@
 [
   {
+    "id": "rss-appstore-us:6bed8b7039c49809",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Door Kickers 2",
+    "url": "https://appstore-discounts.eyelly.me/us/6817019580?lang=en",
+    "summary": "Price: $9.99 → $8.99",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:33b8d7fe897e97e9",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Le Havre: The Inland Port",
+    "url": "https://appstore-discounts.eyelly.me/us/1044671796?lang=en",
+    "summary": "Price: $3.99 → $0.79",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:9cd238fa7792602d",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Terraforming Mars",
+    "url": "https://appstore-discounts.eyelly.me/us/1353471030?lang=en",
+    "summary": "Price: $8.99 → $2.19",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:12dc93facd42b7c2",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Carcassonne – Tiles & Tactics",
+    "url": "https://appstore-discounts.eyelly.me/us/1199912736?lang=en",
+    "summary": "Price: $4.99 → $1.09",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:2a6b223fdd774c17",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Lysoniq",
+    "url": "https://appstore-discounts.eyelly.me/us/6746699177?lang=en",
+    "summary": "Price: $15.99 → Free",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:28f852cab6a4cf54",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "LIFE by THIX",
+    "url": "https://appstore-discounts.eyelly.me/us/1039733201?lang=en",
+    "summary": "Price: $4.99 → Free",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-us:33ad764bf4a90271",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "CHEMIST by THIX",
+    "url": "https://appstore-discounts.eyelly.me/us/440666387?lang=en",
+    "summary": "Price: $8.99 → Free",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-cn:28c79cb94ac9c147",
+    "source_id": "rss-appstore-cn",
+    "source_name": "App Store Discounts (CN)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Lysoniq",
+    "url": "https://appstore-discounts.eyelly.me/cn/6746699177?lang=zh-CN",
+    "summary": "价格: ¥98.00 → 免费",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-cn:c46e08a36a51975c",
+    "source_id": "rss-appstore-cn",
+    "source_name": "App Store Discounts (CN)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "生命 - LIFE",
+    "url": "https://appstore-discounts.eyelly.me/cn/1039733201?lang=zh-CN",
+    "summary": "价格: ¥38.00 → 免费",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
+    "id": "rss-appstore-cn:f063d4541d8d4a01",
+    "source_id": "rss-appstore-cn",
+    "source_name": "App Store Discounts (CN)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "化学家 - CHEMIST",
+    "url": "https://appstore-discounts.eyelly.me/cn/440666387?lang=zh-CN",
+    "summary": "价格: ¥58.00 → 免费",
+    "published_at": "2026-12-23T09:36:38.376Z"
+  },
+  {
     "id": "api-opencode-go-free:iceman-contributor-free",
     "source_id": "api-opencode-go-free",
     "source_name": "OpenCode Go Official Models API (Free Models)",
