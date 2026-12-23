@@ -1,5 +1,38 @@
 [
   {
+    "id": "api-opencode-go-free:iceman-contributor-free",
+    "source_id": "api-opencode-go-free",
+    "source_name": "OpenCode Go Official Models API (Free Models)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Iceman Contributor Free",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "Stealth model, free for a limited time",
+    "published_at": "2026-12-23T06:53:50Z"
+  },
+  {
+    "id": "api-opencode-go-free:beam-contributor",
+    "source_id": "api-opencode-go-free",
+    "source_name": "OpenCode Go Official Models API (Free Models)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Beam Contributor",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
+    "published_at": "2026-12-23T06:53:50Z"
+  },
+  {
+    "id": "api-opencode-go-free:subq-savant-1.4-free",
+    "source_id": "api-opencode-go-free",
+    "source_name": "OpenCode Go Official Models API (Free Models)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: SubQ Savant 1.4 Free",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+    "published_at": "2026-12-23T06:53:50Z"
+  },
+  {
     "id": "gh-free-llm-api-hub:2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847",
     "source_id": "gh-free-llm-api-hub",
     "source_name": "Free LLM API Hub",
@@ -50,6 +83,17 @@
     "published_at": "2026-12-22T20:41:25.622Z"
   },
   {
+    "id": "rss-openai-news:485b3725f878d0a2",
+    "source_id": "rss-openai-news",
+    "source_name": "OpenAI Official News",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
     "id": "rss-appstore-us:8ac2ed9518a34079",
     "source_id": "rss-appstore-us",
     "source_name": "App Store Discounts (US)",
@@ -80,6 +124,17 @@
     "published_at": "2026-12-22T13:02:07Z"
   },
   {
+    "id": "rss-openai-news:bcb138e2775990be",
+    "source_id": "rss-openai-news",
+    "source_name": "OpenAI Official News",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "published_at": "2026-12-22T12:00:00Z"
+  },
+  {
     "id": "gh-free-for-dev:a8a18b8270d4e321854dc3aeeb57914ac733d751",
     "source_id": "gh-free-for-dev",
     "source_name": "Free For Dev",
@@ -100,6 +155,17 @@
     "published_at": "2026-12-22T05:41:49.915Z"
   },
   {
+    "id": "rss-github-changelog:12900a1e3ba9b8f1",
+    "source_id": "rss-github-changelog",
+    "source_name": "GitHub Official Changelog",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitH",
+    "published_at": "2026-12-21T22:00:36Z"
+  },
+  {
     "id": "gh-free-for-dev:ed92e61c895c7eb2cfd199c22829440f83aa4e04",
     "source_id": "gh-free-for-dev",
     "source_name": "Free For Dev",
@@ -108,6 +174,28 @@
     "url": "https://github.com/ripienaar/free-for-dev/commit/ed92e61c895c7eb2cfd199c22829440f83aa4e04",
     "summary": "仓库 `ripienaar/free-for-dev` 更新 (`ed92e61`)",
     "published_at": "2026-12-21T20:07:27Z"
+  },
+  {
+    "id": "rss-github-changelog:6bb05a02ab70ee60",
+    "source_id": "rss-github-changelog",
+    "source_name": "GitHub Official Changelog",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "GPT-Ada is now in private preview for GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+    "published_at": "2026-12-21T14:43:59Z"
+  },
+  {
+    "id": "rss-openai-news:9935b53850acd722",
+    "source_id": "rss-openai-news",
+    "source_name": "OpenAI Official News",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "published_at": "2026-12-21T14:00:00Z"
   },
   {
     "id": "rss-appstore-cn:b7b3c8443340434f",
@@ -138,6 +226,94 @@
     "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/75654b2c09417544b49a46cd0f192e31b8762528",
     "summary": "仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`75654b2`)",
     "published_at": "2026-12-19T13:00:45Z"
+  },
+  {
+    "id": "api-openrouter-free:prime-intellect/intellect-4:free",
+    "source_id": "api-openrouter-free",
+    "source_name": "OpenRouter Official Models API (Free Tier)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Prime Intellect: INTELLECT-4 (free)",
+    "url": "https://openrouter.ai/prime-intellect/intellect-4",
+    "summary": "Model ID: prime-intellect/intellect-4:free · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-19T02:07:52Z"
+  },
+  {
+    "id": "rss-github-changelog:3dfbd08cb096a1aa",
+    "source_id": "rss-github-changelog",
+    "source_name": "GitHub Official Changelog",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "GitHub Copilot models deprecated on December 18, 2026",
+    "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+    "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot mod",
+    "published_at": "2026-12-18T19:18:01Z"
+  },
+  {
+    "id": "rss-huggingface-blog:26040c66e29ca444",
+    "source_id": "rss-huggingface-blog",
+    "source_name": "Hugging Face Official Blog",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "summary": "From Hugging Face Official Blog",
+    "published_at": "2026-12-17T19:24:18Z"
+  },
+  {
+    "id": "rss-huggingface-blog:ee706ac258555a12",
+    "source_id": "rss-huggingface-blog",
+    "source_name": "Hugging Face Official Blog",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "summary": "From Hugging Face Official Blog",
+    "published_at": "2026-12-17T17:52:43Z"
+  },
+  {
+    "id": "rss-huggingface-blog:995fb32450b59999",
+    "source_id": "rss-huggingface-blog",
+    "source_name": "Hugging Face Official Blog",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "summary": "From Hugging Face Official Blog",
+    "published_at": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "api-openrouter-free:google/lyria-4",
+    "source_id": "api-openrouter-free",
+    "source_name": "OpenRouter Official Models API (Free Tier)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Google: Lyria 4",
+    "url": "https://openrouter.ai/google/lyria-4",
+    "summary": "Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-15T23:07:58Z"
+  },
+  {
+    "id": "api-openrouter-free:~recursive/flint-latest:free",
+    "source_id": "api-openrouter-free",
+    "source_name": "OpenRouter Official Models API (Free Tier)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Recursive: Flint Latest (free)",
+    "url": "https://openrouter.ai/~recursive/flint-latest",
+    "summary": "Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-02T23:07:27Z"
+  },
+  {
+    "id": "api-openrouter-free:recursive/flint-v1.1:free",
+    "source_id": "api-openrouter-free",
+    "source_name": "OpenRouter Official Models API (Free Tier)",
+    "category": "Free AI APIs",
+    "origin": "first-party",
+    "title": "Free Model: Recursive: Flint 1.1 (free)",
+    "url": "https://openrouter.ai/recursive/flint-v1.1",
+    "summary": "Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-02T21:54:25Z"
   },
   {
     "id": "gh-always-free-cloud:2893d9710adcfbe90f7e72fa962381a4ad29af98",

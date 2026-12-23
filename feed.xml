@@ -4,7 +4,31 @@
     <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Deals Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>Open-source radar tracking free LLM API tiers, cloud free tiers, App Store discounts, and pricing page diffs.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:12:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:53:55 +0000</lastBuildDate>
+    <item>
+      <title>[Free AI APIs] Free Model: Iceman Contributor Free</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">api-opencode-go-free:iceman-contributor-free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenCode Go Official Models API (Free Models): Stealth model, free for a limited time</description>
+      <pubDate>2026-12-23T06:53:50Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Beam Contributor</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">api-opencode-go-free:beam-contributor</guid>
+      <category>Free AI APIs</category>
+      <description>OpenCode Go Official Models API (Free Models): Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows</description>
+      <pubDate>2026-12-23T06:53:50Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: SubQ Savant 1.4 Free</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">api-opencode-go-free:subq-savant-1.4-free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenCode Go Official Models API (Free Models): Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input</description>
+      <pubDate>2026-12-23T06:53:50Z</pubDate>
+    </item>
     <item>
       <title>[Free AI APIs] chore(generated): regenerate derived files for de1fdbb</title>
       <link>https://github.com/pacocartones/free-llm-api-hub/commit/2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847</link>
@@ -46,6 +70,14 @@
       <pubDate>2026-12-22T20:41:25.622Z</pubDate>
     </item>
     <item>
+      <title>[Official AI Releases] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">rss-openai-news:485b3725f878d0a2</guid>
+      <category>Official AI Releases</category>
+      <description>OpenAI Official News: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
+      <pubDate>2026-12-22T19:00:00Z</pubDate>
+    </item>
+    <item>
       <title>[App Store Discounts] Earlet - All-Day Watch Agent</title>
       <link>https://appstore-discounts.eyelly.me/us/6822574853?lang=en</link>
       <guid isPermaLink="false">rss-appstore-us:8ac2ed9518a34079</guid>
@@ -70,6 +102,14 @@
       <pubDate>2026-12-22T13:02:07Z</pubDate>
     </item>
     <item>
+      <title>[Official AI Releases] An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="false">rss-openai-news:bcb138e2775990be</guid>
+      <category>Official AI Releases</category>
+      <description>OpenAI Official News: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
+      <pubDate>2026-12-22T12:00:00Z</pubDate>
+    </item>
+    <item>
       <title>[Cloud &amp; Dev Free Tiers] enough with the form hosts</title>
       <link>https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751</link>
       <guid isPermaLink="false">gh-free-for-dev:a8a18b8270d4e321854dc3aeeb57914ac733d751</guid>
@@ -86,12 +126,36 @@
       <pubDate>2026-12-22T05:41:49.915Z</pubDate>
     </item>
     <item>
+      <title>[Cloud &amp; Dev Free Tiers] Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
+      <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
+      <guid isPermaLink="false">rss-github-changelog:12900a1e3ba9b8f1</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>GitHub Official Changelog: Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitH</description>
+      <pubDate>2026-12-21T22:00:36Z</pubDate>
+    </item>
+    <item>
       <title>[Cloud &amp; Dev Free Tiers] Merge pull request #5404 from ShashankS1011/fix/update-google-ai-studio-free-tier</title>
       <link>https://github.com/ripienaar/free-for-dev/commit/ed92e61c895c7eb2cfd199c22829440f83aa4e04</link>
       <guid isPermaLink="false">gh-free-for-dev:ed92e61c895c7eb2cfd199c22829440f83aa4e04</guid>
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>Free For Dev: 仓库 `ripienaar/free-for-dev` 更新 (`ed92e61`)</description>
       <pubDate>2026-12-21T20:07:27Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] GPT-Ada is now in private preview for GitHub Copilot</title>
+      <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
+      <guid isPermaLink="false">rss-github-changelog:6bb05a02ab70ee60</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>GitHub Official Changelog: OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .</description>
+      <pubDate>2026-12-21T14:43:59Z</pubDate>
+    </item>
+    <item>
+      <title>[Official AI Releases] Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">rss-openai-news:9935b53850acd722</guid>
+      <category>Official AI Releases</category>
+      <description>OpenAI Official News: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
+      <pubDate>2026-12-21T14:00:00Z</pubDate>
     </item>
     <item>
       <title>[App Store Discounts] Moment Pro Camera II</title>
@@ -116,6 +180,70 @@
       <category>Free AI APIs</category>
       <description>Free LLM API Provider (Global &amp; CN): 仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`75654b2`)</description>
       <pubDate>2026-12-19T13:00:45Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Prime Intellect: INTELLECT-4 (free)</title>
+      <link>https://openrouter.ai/prime-intellect/intellect-4</link>
+      <guid isPermaLink="false">api-openrouter-free:prime-intellect/intellect-4:free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: prime-intellect/intellect-4:free · 1048K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-19T02:07:52Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] GitHub Copilot models deprecated on December 18, 2026</title>
+      <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/</link>
+      <guid isPermaLink="false">rss-github-changelog:3dfbd08cb096a1aa</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>GitHub Official Changelog: As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot mod</description>
+      <pubDate>2026-12-18T19:18:01Z</pubDate>
+    </item>
+    <item>
+      <title>[Official AI Releases] Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="false">rss-huggingface-blog:26040c66e29ca444</guid>
+      <category>Official AI Releases</category>
+      <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
+      <pubDate>2026-12-17T19:24:18Z</pubDate>
+    </item>
+    <item>
+      <title>[Official AI Releases] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid isPermaLink="false">rss-huggingface-blog:ee706ac258555a12</guid>
+      <category>Official AI Releases</category>
+      <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
+      <pubDate>2026-12-17T17:52:43Z</pubDate>
+    </item>
+    <item>
+      <title>[Official AI Releases] Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+      <guid isPermaLink="false">rss-huggingface-blog:995fb32450b59999</guid>
+      <category>Official AI Releases</category>
+      <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
+      <pubDate>2026-12-17T00:00:00Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Google: Lyria 4</title>
+      <link>https://openrouter.ai/google/lyria-4</link>
+      <guid isPermaLink="false">api-openrouter-free:google/lyria-4</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-15T23:07:58Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Recursive: Flint Latest (free)</title>
+      <link>https://openrouter.ai/~recursive/flint-latest</link>
+      <guid isPermaLink="false">api-openrouter-free:~recursive/flint-latest:free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-02T23:07:27Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Recursive: Flint 1.1 (free)</title>
+      <link>https://openrouter.ai/recursive/flint-v1.1</link>
+      <guid isPermaLink="false">api-openrouter-free:recursive/flint-v1.1:free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-02T21:54:25Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Create README.md</title>
