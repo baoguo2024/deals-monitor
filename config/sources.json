@@ -8,7 +8,7 @@
     {
       "id": "gh-awesome-free-llm-apis",
       "name": "Awesome Free LLM APIs",
-      "category": "AI 免费额度",
+      "category": "Free AI APIs",
       "repo": "mnfst/awesome-free-llm-apis",
       "branch": "main",
       "enabled": true,
@@ -17,7 +17,7 @@
     {
       "id": "gh-free-llm-api-hub",
       "name": "Free LLM API Hub",
-      "category": "AI 免费额度",
+      "category": "Free AI APIs",
       "repo": "pacocartones/free-llm-api-hub",
       "branch": "main",
       "enabled": true,
@@ -25,8 +25,8 @@
     },
     {
       "id": "gh-free-llm-cn",
-      "name": "Free LLM API Provider (含国内)",
-      "category": "AI 免费额度",
+      "name": "Free LLM API Provider (Global & CN)",
+      "category": "Free AI APIs",
       "repo": "CYBIRD-D/FREE-LLM-API-Provider",
       "branch": "main",
       "enabled": true,
@@ -35,7 +35,7 @@
     {
       "id": "gh-free-for-dev",
       "name": "Free For Dev",
-      "category": "开发/云服务免费资源",
+      "category": "Cloud & Dev Free Tiers",
       "repo": "ripienaar/free-for-dev",
       "branch": "master",
       "enabled": true,
@@ -44,7 +44,7 @@
     {
       "id": "gh-always-free-cloud",
       "name": "Best Always-Free Cloud Platforms",
-      "category": "开发/云服务免费资源",
+      "category": "Cloud & Dev Free Tiers",
       "repo": "hashirahmad/Best-always-free-tier-cloud-platforms",
       "branch": "main",
       "enabled": true,
@@ -53,22 +53,9 @@
   ],
   "rss_feeds": [
     {
-      "id": "rss-appstore-cn",
-      "name": "App Store 限免/降价 (国区)",
-      "category": "App Store 限免",
-      "url": "https://raw.githubusercontent.com/appstore-discounts/appstore-discounts/main/rss/cn.xml",
-      "enabled": true,
-      "max_entries": 15,
-      "include_keywords": [],
-      "exclude_keywords": [
-        "欢迎订阅",
-        "统计数据报告"
-      ]
-    },
-    {
       "id": "rss-appstore-us",
-      "name": "App Store Discounts (美区)",
-      "category": "App Store 限免",
+      "name": "App Store Discounts (US)",
+      "category": "App Store Discounts",
       "url": "https://raw.githubusercontent.com/appstore-discounts/appstore-discounts/main/rss/us.xml",
       "enabled": true,
       "max_entries": 15,
@@ -77,13 +64,26 @@
         "Welcome to subscribe",
         "Statistical Data Report"
       ]
+    },
+    {
+      "id": "rss-appstore-cn",
+      "name": "App Store Discounts (CN)",
+      "category": "App Store Discounts",
+      "url": "https://raw.githubusercontent.com/appstore-discounts/appstore-discounts/main/rss/cn.xml",
+      "enabled": true,
+      "max_entries": 15,
+      "include_keywords": [],
+      "exclude_keywords": [
+        "欢迎订阅",
+        "统计数据报告"
+      ]
     }
   ],
   "web_watches": [
     {
       "id": "web-google-ai-connect",
-      "name": "Google AI Ultra 第三方 Coding Agent 试点政策",
-      "category": "网页变化监控",
+      "name": "Google AI Ultra Coding Agents Pilot",
+      "category": "Pricing & Promo Watch",
       "url": "https://ai.dev/connect",
       "enabled": true,
       "ignore_patterns": [
@@ -92,8 +92,8 @@
     },
     {
       "id": "web-google-ai-plans",
-      "name": "Google AI Studio 套餐与月度 API Credits",
-      "category": "网页变化监控",
+      "name": "Google AI Studio Plans & API Credits",
+      "category": "Pricing & Promo Watch",
       "url": "https://aistudio.google.com/docs/google-ai-plans",
       "enabled": true,
       "ignore_patterns": [
@@ -102,8 +102,8 @@
     },
     {
       "id": "web-opencode-go",
-      "name": "OpenCode Go 订阅价格与限免模型",
-      "category": "网页变化监控",
+      "name": "OpenCode Go Pricing & Free Models",
+      "category": "Pricing & Promo Watch",
       "url": "https://opencode.ai/docs/console/go/",
       "enabled": true,
       "ignore_patterns": [

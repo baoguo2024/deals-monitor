@@ -4,5 +4,9 @@ __pycache__/
 .env
 .venv/
 venv/
+_site/
+build/
+dist/
+*.egg-info/
 .DS_Store
 Thumbs.db

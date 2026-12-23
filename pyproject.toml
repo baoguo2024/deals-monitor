@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deals-monitor"
+version = "0.1.0"
+description = "Zero-dependency open-source radar for free LLM APIs, cloud free tiers, App Store discounts, and pricing page changes."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "baoguo2024" }
+]
+keywords = ["llm", "free-api", "deals", "monitor", "rss", "changedetection", "github-actions"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://baoguo2024.github.io/deals-monitor/"
+Repository = "https://github.com/baoguo2024/deals-monitor"
+Issues = "https://github.com/baoguo2024/deals-monitor/issues"
+
+[project.scripts]
+deals-monitor = "src.monitor:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

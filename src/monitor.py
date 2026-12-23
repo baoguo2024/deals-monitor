@@ -1,4 +1,4 @@
-"""Main orchestrator for deals-monitor."""
+"""Main CLI & orchestrator for deals-monitor."""
 
 from __future__ import annotations
 
@@ -12,16 +12,11 @@ from typing import Any
 from src.fetchers.github_repos import check_github_repo
 from src.fetchers.rss_feeds import check_rss_feed
 from src.fetchers.web_watch import check_web_watch
-from src.notifiers import dispatch_notifications
-from src.renderer import update_readme, write_rss_feed
+from src.notifiers import DEFAULT_DASHBOARD_URL, dispatch_notifications
+from src.renderer import update_readme, write_html_dashboard, write_rss_feed
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-CONFIG_PATH = ROOT_DIR / "config" / "sources.json"
-DATA_DIR = ROOT_DIR / "data"
-STATE_PATH = DATA_DIR / "state.json"
-HISTORY_PATH = DATA_DIR / "latest_deals.json"
-README_PATH = ROOT_DIR / "README.md"
-FEED_PATH = ROOT_DIR / "feed.xml"
+DEFAULT_CONFIG_PATH = ROOT_DIR / "config" / "sources.json"
 
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -55,9 +50,12 @@ def _merge_history(
 
 
 def run_monitor(
+    config_path: Path = DEFAULT_CONFIG_PATH,
+    output_dir: Path = ROOT_DIR,
     dry_run: bool = False,
     no_notify: bool = False,
     test_notify: bool = False,
+    force_render: bool = False,
 ) -> int:
     if test_notify:
         now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -65,40 +63,52 @@ def run_monitor(
             {
                 "id": f"test:{now_iso}",
                 "source_id": "test",
-                "source_name": "deals-monitor 测试",
-                "category": "系统测试",
-                "title": "Webhook 推送通路测试成功",
-                "url": "https://github.com/baoguo2024/deals-monitor",
-                "summary": f"这是一条来自 GitHub Actions 的测试推送（UTC {now_iso}）。",
+                "source_name": "deals-monitor",
+                "category": "System Test",
+                "title": "Notification channel test succeeded",
+                "url": DEFAULT_DASHBOARD_URL,
+                "summary": f"Test notification triggered from deals-monitor at UTC {now_iso}.",
                 "published_at": now_iso,
             }
         ]
-        channels = dispatch_notifications(sample, title="deals-monitor 推送测试")
+        channels = dispatch_notifications(sample, title="Deals Monitor — Notification Test")
         if not channels:
-            print("[test-notify] 未检测到任何已配置的 Webhook Secret（DINGTALK_WEBHOOK / FEISHU_WEBHOOK / WECOM_WEBHOOK）。")
+            print(
+                "[test-notify] No notification secrets configured "
+                "(TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID, DISCORD_WEBHOOK, NTFY_TOPIC, "
+                "DINGTALK_WEBHOOK, FEISHU_WEBHOOK, WECOM_WEBHOOK, or GENERIC_WEBHOOK)."
+            )
             return 1
-        print(f"[test-notify] 测试消息已发送到: {', '.join(channels)}")
+        print(f"[test-notify] Sent test notification to: {', '.join(channels)}")
         return 0
 
-    config = _load_json(CONFIG_PATH, {})
+    config = _load_json(config_path, {})
     settings = config.get("settings", {})
     timeout = int(settings.get("request_timeout_sec", 20))
     max_history = int(settings.get("max_history_items", 100))
     max_notify = int(settings.get("max_items_per_notification", 12))
 
-    state = _load_json(STATE_PATH, {"github_repos": {}, "rss_feeds": {}, "web_watches": {}})
+    data_dir = output_dir / "data"
+    state_path = data_dir / "state.json"
+    history_path = data_dir / "latest_deals.json"
+    feed_path = output_dir / "feed.xml"
+    html_path = output_dir / "index.html"
+    readme_path = output_dir / "README.md"
+
+    state = _load_json(state_path, {"github_repos": {}, "rss_feeds": {}, "web_watches": {}})
     prev_state_serialized = json.dumps(state, ensure_ascii=False, sort_keys=True)
-    history = _load_json(HISTORY_PATH, [])
+    history = _load_json(history_path, [])
     prev_history_serialized = json.dumps(history, ensure_ascii=False, sort_keys=True)
 
     notify_items: list[dict[str, Any]] = []
     history_additions: list[dict[str, Any]] = []
     errors: list[str] = []
+    enabled_sources = 0
 
-    # 1. GitHub upstream repos
     for source in config.get("github_repos", []):
         if not source.get("enabled", True):
             continue
+        enabled_sources += 1
         sid = source["id"]
         try:
             n_items, h_items, new_src_state = check_github_repo(
@@ -113,10 +123,10 @@ def run_monitor(
             print(msg)
             errors.append(msg)
 
-    # 2. RSS / Atom feeds
     for source in config.get("rss_feeds", []):
         if not source.get("enabled", True):
             continue
+        enabled_sources += 1
         sid = source["id"]
         try:
             n_items, h_items, new_src_state = check_rss_feed(
@@ -131,10 +141,10 @@ def run_monitor(
             print(msg)
             errors.append(msg)
 
-    # 3. Custom web page change watches
     for source in config.get("web_watches", []):
         if not source.get("enabled", True):
             continue
+        enabled_sources += 1
         sid = source["id"]
         try:
             n_items, h_items, new_src_state = check_web_watch(
@@ -163,16 +173,28 @@ def run_monitor(
         )
         return 0
 
-    if state_changed or not STATE_PATH.exists():
-        _save_json(STATE_PATH, state)
-    if history_changed or not HISTORY_PATH.exists():
-        _save_json(HISTORY_PATH, merged_history)
-        update_readme(README_PATH, merged_history, updated_at=now_iso)
-        write_rss_feed(FEED_PATH, merged_history)
-    elif not FEED_PATH.exists():
-        write_rss_feed(FEED_PATH, merged_history)
+    if state_changed or not state_path.exists():
+        _save_json(state_path, state)
+
+    need_render = (
+        force_render
+        or history_changed
+        or not history_path.exists()
+        or not feed_path.exists()
+        or not html_path.exists()
+    )
+    if need_render:
+        _save_json(history_path, merged_history)
+        write_rss_feed(feed_path, merged_history)
+        write_html_dashboard(
+            html_path,
+            merged_history,
+            updated_at=now_iso,
+            source_count=enabled_sources,
+        )
+        update_readme(readme_path, merged_history, updated_at=now_iso)
     else:
-        print("[summary] No new deals or state changes; skipping README/feed rewrite.")
+        print("[summary] No new deals or state changes; skipping output rewrite.")
 
     if notify_items and not no_notify:
         dispatch_notifications(notify_items, max_items=max_notify)
@@ -187,12 +209,35 @@ def run_monitor(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Deals & Free Resources Monitor")
-    parser.add_argument("--dry-run", action="store_true", help="Fetch without writing files or sending notifications")
-    parser.add_argument("--no-notify", action="store_true", help="Update state/README/RSS without sending webhooks")
-    parser.add_argument("--test-notify", action="store_true", help="Send a test notification to configured webhooks")
+    parser = argparse.ArgumentParser(
+        prog="deals-monitor",
+        description="Open-source radar for free LLM APIs, cloud free tiers, App Store discounts, and pricing diffs.",
+    )
+    parser.add_argument(
+        "--config",
+        type=Path,
+        default=DEFAULT_CONFIG_PATH,
+        help="Path to sources JSON config file",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=ROOT_DIR,
+        help="Directory where state, JSON API, RSS feed, and HTML dashboard are written",
+    )
+    parser.add_argument("--dry-run", action="store_true", help="Fetch without writing files or pushing notifications")
+    parser.add_argument("--no-notify", action="store_true", help="Write outputs without sending notifications")
+    parser.add_argument("--test-notify", action="store_true", help="Send a test alert to configured channels")
+    parser.add_argument("--force-render", action="store_true", help="Always regenerate HTML dashboard and RSS feed")
     args = parser.parse_args()
-    return run_monitor(dry_run=args.dry_run, no_notify=args.no_notify, test_notify=args.test_notify)
+    return run_monitor(
+        config_path=args.config,
+        output_dir=args.output_dir,
+        dry_run=args.dry_run,
+        no_notify=args.no_notify,
+        test_notify=args.test_notify,
+        force_render=args.force_render,
+    )
 
 
 if __name__ == "__main__":

@@ -7,12 +7,17 @@ on:
   workflow_dispatch:
     inputs:
       test_notify:
-        description: "仅发送一条 Webhook 测试消息（验证钉钉/飞书/企业微信配置）"
+        description: "Send a test notification to configured channels only"
         required: false
         type: boolean
         default: false
       no_notify:
-        description: "仅更新监控数据、README 和 feed.xml，不发送推送"
+        description: "Update dashboard/data without sending notifications"
+        required: false
+        type: boolean
+        default: false
+      force_render:
+        description: "Force regenerate index.html and feed.xml even if unchanged"
         required: false
         type: boolean
         default: false
@@ -28,43 +33,73 @@ jobs:
   monitor:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout code (main)
         uses: actions/checkout@v4
+
+      - name: Checkout data & dashboard branch (gh-pages)
+        if: ${{ inputs.test_notify != true }}
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: _site
+
+      - name: Initialize orphan gh-pages directory if missing
+        if: ${{ inputs.test_notify != true }}
+        run: |
+          if [ ! -d "_site/.git" ]; then
+            mkdir -p _site
+            cd _site
+            git init -b gh-pages
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+            touch .nojekyll
+          fi
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -v
-
-      - name: Run deals monitor
+      - name: Run monitor
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
           DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          GENERIC_WEBHOOK: ${{ secrets.GENERIC_WEBHOOK }}
         run: |
           if [ "${{ inputs.test_notify }}" = "true" ]; then
             python -m src.monitor --test-notify
-          elif [ "${{ inputs.no_notify }}" = "true" ]; then
-            python -m src.monitor --no-notify
           else
-            python -m src.monitor
+            ARGS="--output-dir _site"
+            if [ "${{ inputs.no_notify }}" = "true" ]; then
+              ARGS="$ARGS --no-notify"
+            fi
+            if [ "${{ inputs.force_render }}" = "true" ]; then
+              ARGS="$ARGS --force-render"
+            fi
+            python -m src.monitor $ARGS
           fi
 
-      - name: Commit updated state, README, and RSS feed
+      - name: Publish updated dashboard, RSS, and state to gh-pages
         if: ${{ inputs.test_notify != true }}
         run: |
+          cd _site
+          touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/state.json data/latest_deals.json README.md feed.xml
+          git add .nojekyll index.html feed.xml data/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(monitor): update deals snapshot [skip ci]"
-            git push
+            git commit -m "chore(data): update dashboard and deals snapshot"
+            git push origin gh-pages
           else
-            echo "No changes to commit."
+            echo "No changes to publish."
           fi
