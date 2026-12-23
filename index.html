@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Pricing Radar</title>
+  <meta name="description" content="Open-source automated monitor for free LLM API tiers, cloud free resources, App Store discounts, and pricing page changes." />
+  <link rel="alternate" type="application/rss+xml" title="Deals Monitor RSS" href="./feed.xml" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a2f;
+      --surface-hover: #192440;
+      --border: #243252;
+      --text: #e6edf7;
+      --muted: #93a4c3;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --green: #10b981;
+      --radius: 12px;
+    }
+    [data-theme="light"] {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-hover: #f1f5fb;
+      --border: #dce3f0;
+      --text: #0f172a;
+      --muted: #55647c;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --green: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--surface-hover); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.92; background: var(--accent); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+    .stat-label { color: var(--muted); font-size: 0.8rem; }
+    .stat-value { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .search {
+      flex: 1 1 240px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+    }
+    .search:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .list {
+      display: grid;
+      gap: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .badge {
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .source {
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .card-title {
+      display: block;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      margin-bottom: 4px;
+      word-break: break-word;
+    }
+    .card-title:hover { color: var(--accent); }
+    .summary {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+    .empty {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Deals Monitor</h1>
+        <p class="subtitle">Open-source radar for free LLM APIs, cloud free tiers, App Store discounts &amp; pricing diffs.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="./feed.xml" target="_blank" rel="noopener">RSS Feed</a>
+        <a class="btn" href="./data/latest_deals.json" target="_blank" rel="noopener">JSON API</a>
+        <button class="btn" id="themeBtn" type="button">Theme</button>
+        <a class="btn btn-primary" href="https://github.com/baoguo2024/deals-monitor" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-label">Tracked Updates</div>
+        <div class="stat-value" id="statTotal">15</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Sources</div>
+        <div class="stat-value">10</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Last Sync (UTC)</div>
+        <div class="stat-value" style="font-size:0.95rem">2026-12-23T06:12:10Z</div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <input class="search" id="searchInput" type="search" placeholder="Search deals, models, apps, or sources..." aria-label="Search deals" />
+    </div>
+    <div class="chips" id="chips"></div>
+    <main class="list" id="list"></main>
+
+    <footer>
+      Powered by <a href="https://github.com/baoguo2024/deals-monitor" target="_blank" rel="noopener">baoguo2024/deals-monitor</a> ·
+      Zero-dependency Python + GitHub Actions · MIT License
+    </footer>
+  </div>
+
+  <script>
+    const ITEMS = [{"id": "gh-free-llm-api-hub:2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847", "source_id": "gh-free-llm-api-hub", "source_name": "Free LLM API Hub", "category": "Free AI APIs", "title": "chore(generated): regenerate derived files for de1fdbb", "url": "https://github.com/pacocartones/free-llm-api-hub/commit/2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847", "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`2a2e3b0`)", "published_at": "2026-12-23T04:38:48Z"}, {"id": "gh-free-llm-api-hub:de1fdbbba50995276d1c50646bb3dbe57d30d9fe", "source_id": "gh-free-llm-api-hub", "source_name": "Free LLM API Hub", "category": "Free AI APIs", "title": "Merge pull request #1515 from pacocartones/data/groq-limits", "url": "https://github.com/pacocartones/free-llm-api-hub/commit/de1fdbbba50995276d1c50646bb3dbe57d30d9fe", "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`de1fdbb`)", "published_at": "2026-12-23T04:36:30Z"}, {"id": "rss-appstore-us:a042d567d47d4282", "source_id": "rss-appstore-us", "source_name": "App Store Discounts (US)", "category": "App Store Discounts", "title": "Bass Modes Symmetry School", "url": "https://appstore-discounts.eyelly.me/us/441142802?lang=en", "summary": "Price: $16.99 → $9.99", "published_at": "2026-12-23T01:03:04.146Z"}, {"id": "rss-appstore-cn:85da93d36507571c", "source_id": "rss-appstore-cn", "source_name": "App Store Discounts (CN)", "category": "App Store Discounts", "title": "Bass Modes Symmetry School", "url": "https://appstore-discounts.eyelly.me/cn/441142802?lang=zh-CN", "summary": "价格: ¥118.00 → ¥68.00", "published_at": "2026-12-23T01:03:04.146Z"}, {"id": "rss-appstore-us:d3fb01aea6d1c22c", "source_id": "rss-appstore-us", "source_name": "App Store Discounts (US)", "category": "App Store Discounts", "title": "Earlet - All-Day Watch Agent", "url": "https://appstore-discounts.eyelly.me/us/6822574853?lang=en", "summary": "Take My Money · Monthly: $149.99 → $14.99", "published_at": "2026-12-22T20:41:25.622Z"}, {"id": "rss-appstore-us:8ac2ed9518a34079", "source_id": "rss-appstore-us", "source_name": "App Store Discounts (US)", "category": "App Store Discounts", "title": "Earlet - All-Day Watch Agent", "url": "https://appstore-discounts.eyelly.me/us/6822574853?lang=en", "summary": "Take My Money · Once: $14.99 → $0.99", "published_at": "2026-12-22T13:32:40.003Z"}, {"id": "gh-awesome-free-llm-apis:6e244868c39cc2b2bad6006959caa4f32472a2fc", "source_id": "gh-awesome-free-llm-apis", "source_name": "Awesome Free LLM APIs", "category": "Free AI APIs", "title": "Merge pull request #336 from mnfst/skill/privacy-inpherio", "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/6e244868c39cc2b2bad6006959caa4f32472a2fc", "summary": "仓库 `mnfst/awesome-free-llm-apis` 更新 (`6e24486`)", "published_at": "2026-12-22T13:07:43Z"}, {"id": "gh-awesome-free-llm-apis:382204af21c6905eee392dddb53688a899f1d98b", "source_id": "gh-awesome-free-llm-apis", "source_name": "Awesome Free LLM APIs", "category": "Free AI APIs", "title": "Name Inpherio in the skill's privacy guidance", "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/382204af21c6905eee392dddb53688a899f1d98b", "summary": "仓库 `mnfst/awesome-free-llm-apis` 更新 (`382204a`)", "published_at": "2026-12-22T13:02:07Z"}, {"id": "gh-free-for-dev:a8a18b8270d4e321854dc3aeeb57914ac733d751", "source_id": "gh-free-for-dev", "source_name": "Free For Dev", "category": "Cloud & Dev Free Tiers", "title": "enough with the form hosts", "url": "https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751", "summary": "仓库 `ripienaar/free-for-dev` 更新 (`a8a18b8`)", "published_at": "2026-12-22T09:26:37Z"}, {"id": "rss-appstore-cn:85b8d83c088543db", "source_id": "rss-appstore-cn", "source_name": "App Store Discounts (CN)", "category": "App Store Discounts", "title": "足迹-时光轨迹·每日轨迹·记录一生轨迹·GPS", "url": "https://appstore-discounts.eyelly.me/cn/6752662508?lang=zh-CN", "summary": "价格: ¥8.00 → ¥1.00", "published_at": "2026-12-22T05:41:49.915Z"}, {"id": "gh-free-for-dev:ed92e61c895c7eb2cfd199c22829440f83aa4e04", "source_id": "gh-free-for-dev", "source_name": "Free For Dev", "category": "Cloud & Dev Free Tiers", "title": "Merge pull request #5404 from ShashankS1011/fix/update-google-ai-studio-free-tier", "url": "https://github.com/ripienaar/free-for-dev/commit/ed92e61c895c7eb2cfd199c22829440f83aa4e04", "summary": "仓库 `ripienaar/free-for-dev` 更新 (`ed92e61`)", "published_at": "2026-12-21T20:07:27Z"}, {"id": "rss-appstore-cn:b7b3c8443340434f", "source_id": "rss-appstore-cn", "source_name": "App Store Discounts (CN)", "category": "App Store Discounts", "title": "Moment Pro Camera II", "url": "https://appstore-discounts.eyelly.me/cn/6748837351?lang=zh-CN", "summary": "Lifetime: ¥168.00 → ¥148.00", "published_at": "2026-12-20T16:52:53.097Z"}, {"id": "gh-free-llm-cn:dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2", "source_id": "gh-free-llm-cn", "source_name": "Free LLM API Provider (Global & CN)", "category": "Free AI APIs", "title": "Adopt MITNC-1.0 for original work and add README license badges", "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2", "summary": "仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`dbf7c9c`)", "published_at": "2026-12-20T06:11:27Z"}, {"id": "gh-free-llm-cn:75654b2c09417544b49a46cd0f192e31b8762528", "source_id": "gh-free-llm-cn", "source_name": "Free LLM API Provider (Global & CN)", "category": "Free AI APIs", "title": "List Gemini Helium free access and sync Helium and Glimmer 1.5 prices", "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/75654b2c09417544b49a46cd0f192e31b8762528", "summary": "仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`75654b2`)", "published_at": "2026-12-19T13:00:45Z"}, {"id": "gh-always-free-cloud:2893d9710adcfbe90f7e72fa962381a4ad29af98", "source_id": "gh-always-free-cloud", "source_name": "Best Always-Free Cloud Platforms", "category": "Cloud & Dev Free Tiers", "title": "Create README.md", "url": "https://github.com/hashirahmad/Best-always-free-tier-cloud-platforms/commit/2893d9710adcfbe90f7e72fa962381a4ad29af98", "summary": "仓库 `hashirahmad/Best-always-free-tier-cloud-platforms` 更新 (`2893d97`)", "published_at": "2021-09-09T18:28:42Z"}];
+    let activeCategory = "ALL";
+    let query = "";
+
+    const themeBtn = document.getElementById("themeBtn");
+    const savedTheme = localStorage.getItem("dm-theme");
+    if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("dm-theme", next);
+    });
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderChips() {
+      const counts = { ALL: ITEMS.length };
+      for (const item of ITEMS) {
+        const c = item.category || "Other";
+        counts[c] = (counts[c] || 0) + 1;
+      }
+      const container = document.getElementById("chips");
+      container.innerHTML = Object.entries(counts)
+        .map(([cat, count]) => {
+          const label = cat === "ALL" ? "All" : cat;
+          const cls = cat === activeCategory ? "chip active" : "chip";
+          return `<button type="button" class="${cls}" data-cat="${escapeHtml(cat)}">${escapeHtml(label)} (${count})</button>`;
+        })
+        .join("");
+      container.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.getAttribute("data-cat");
+          renderChips();
+          renderList();
+        });
+      });
+    }
+
+    function renderList() {
+      const q = query.trim().toLowerCase();
+      const filtered = ITEMS.filter(item => {
+        if (activeCategory !== "ALL" && (item.category || "Other") !== activeCategory) return false;
+        if (!q) return true;
+        const hay = `${item.title || ""} ${item.summary || ""} ${item.source_name || ""} ${item.category || ""}`.toLowerCase();
+        return hay.includes(q);
+      });
+      const list = document.getElementById("list");
+      if (!filtered.length) {
+        list.innerHTML = '<div class="empty">No matching updates found.</div>';
+        return;
+      }
+      list.innerHTML = filtered
+        .map(item => {
+          const ts = (item.published_at || "").slice(0, 16).replace("T", " ");
+          const safeUrl = /^https?:\/\//i.test(item.url || "") ? escapeHtml(item.url) : "#";
+          return `
+            <article class="card">
+              <div class="meta">
+                <span class="badge">${escapeHtml(item.category || "Deal")}</span>
+                <span class="source">${escapeHtml(item.source_name || "")}</span>
+                <span>${escapeHtml(ts)}</span>
+              </div>
+              <a class="card-title" href="${safeUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || "Update")}</a>
+              <p class="summary">${escapeHtml(item.summary || "")}</p>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      query = e.target.value;
+      renderList();
+    });
+
+    renderChips();
+    renderList();
+  </script>
+</body>
+</html>
