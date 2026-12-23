@@ -1,5 +1,104 @@
 [
   {
+    "id": "web-cloudflare-workers-pricing:d190c030a82a871e",
+    "source_id": "web-cloudflare-workers-pricing",
+    "source_name": "Cloudflare Workers Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Cloudflare Workers Official Pricing & Free Tier",
+    "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "summary": "页面内容发生更新",
+    "published_at": "2026-12-23T23:50:07Z"
+  },
+  {
+    "id": "web-opencode-go:39b390afd558cf5e",
+    "source_id": "web-opencode-go",
+    "source_name": "OpenCode Go Pricing & Free Models",
+    "category": "Pricing & Promo Watch",
+    "origin": "first-party",
+    "title": "Page updated: OpenCode Go Pricing & Free Models",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "新增: []Gateways ; See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi, and Raycast, or ; Gateways to route Go through LiteLLM, Bifrost, Portkey, or Kong AI Gateway. | 移除: See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi,",
+    "published_at": "2026-12-23T23:50:07Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "Merge pull request #1542 from pacocartones/fix/page-reader-followups",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`bc8d1c1`) | 新增链接: https://docs.example.com/endless, https://a.example/x, https://a.example/x_(y",
+    "published_at": "2026-12-23T20:59:13Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:4f3c63c68d088e0debef7629ccd8fc434a7bf27b",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "Merge pull request #1544 from pacocartones/docs/tldr-phone-example",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/4f3c63c68d088e0debef7629ccd8fc434a7bf27b",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`4f3c63c`) | 新增链接: https://freellmapihub.com/p/ovhcloud-ai-endpoints",
+    "published_at": "2026-12-23T20:53:28Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:b413a4087452a47e5e1acb4ec21fff7fac394c11",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "chore(generated): regenerate derived files for 3e25cb3",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/b413a4087452a47e5e1acb4ec21fff7fac394c11",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`b413a40`) | 新增链接: https://console.upstage.ai/docs/getting-started, https://console.upstage.ai/docs/guides/rate-limits, https://console.upstage.ai/docs/resources/faq.md",
+    "published_at": "2026-12-23T20:52:18Z"
+  },
+  {
+    "id": "rss-appstore-us:fcd9e8a93949b8c1",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Keeps: Cost Per Use Tracker",
+    "url": "https://appstore-discounts.eyelly.me/us/6811795155?lang=en",
+    "summary": "Keeps Pro: $39.99 → $29.99",
+    "published_at": "2026-12-23T18:42:28.812Z"
+  },
+  {
+    "id": "rss-appstore-us:789678ddaef0058d",
+    "source_id": "rss-appstore-us",
+    "source_name": "App Store Discounts (US)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Dino Rush",
+    "url": "https://appstore-discounts.eyelly.me/us/396101698?lang=en",
+    "summary": "Price: $1.99 → Free",
+    "published_at": "2026-12-23T18:42:28.812Z"
+  },
+  {
+    "id": "rss-appstore-cn:2af565345bd2dcab",
+    "source_id": "rss-appstore-cn",
+    "source_name": "App Store Discounts (CN)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "Baby Sensory Signbook",
+    "url": "https://appstore-discounts.eyelly.me/cn/1241383990?lang=zh-CN",
+    "summary": "价格: ¥28.00 → 免费",
+    "published_at": "2026-12-23T18:42:28.812Z"
+  },
+  {
+    "id": "rss-appstore-cn:c917ad746f2dee51",
+    "source_id": "rss-appstore-cn",
+    "source_name": "App Store Discounts (CN)",
+    "category": "App Store Discounts",
+    "origin": "community",
+    "title": "蜡烛人",
+    "url": "https://appstore-discounts.eyelly.me/cn/1344655035?lang=zh-CN",
+    "summary": "蜡烛人完整版: ¥30.00 → ¥18.00",
+    "published_at": "2026-12-23T18:42:28.812Z"
+  },
+  {
     "id": "gh-free-llm-api-hub:0f4397935c7488cbea75fbea40e6df492e92a08e",
     "source_id": "gh-free-llm-api-hub",
     "source_name": "Free LLM API Hub",

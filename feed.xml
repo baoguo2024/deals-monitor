@@ -4,7 +4,79 @@
     <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Deals Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>Open-source radar tracking free LLM API tiers, cloud free tiers, App Store discounts, and pricing page diffs.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:15:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:50:07 +0000</lastBuildDate>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Cloudflare Workers Official Pricing &amp; Free Tier</title>
+      <link>https://developers.cloudflare.com/workers/platform/pricing/</link>
+      <guid isPermaLink="false">web-cloudflare-workers-pricing:d190c030a82a871e</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Cloudflare Workers Official Pricing &amp; Free Tier: 页面内容发生更新</description>
+      <pubDate>2026-12-23T23:50:07Z</pubDate>
+    </item>
+    <item>
+      <title>[Pricing &amp; Promo Watch] Page updated: OpenCode Go Pricing &amp; Free Models</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">web-opencode-go:39b390afd558cf5e</guid>
+      <category>Pricing &amp; Promo Watch</category>
+      <description>OpenCode Go Pricing &amp; Free Models: 新增: []Gateways ; See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi, and Raycast, or ; Gateways to route Go through LiteLLM, Bifrost, Portkey, or Kong AI Gateway. | 移除: See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi,</description>
+      <pubDate>2026-12-23T23:50:07Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Merge pull request #1542 from pacocartones/fix/page-reader-followups</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`bc8d1c1`) | 新增链接: https://docs.example.com/endless, https://a.example/x, https://a.example/x_(y</description>
+      <pubDate>2026-12-23T20:59:13Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Merge pull request #1544 from pacocartones/docs/tldr-phone-example</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/4f3c63c68d088e0debef7629ccd8fc434a7bf27b</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:4f3c63c68d088e0debef7629ccd8fc434a7bf27b</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`4f3c63c`) | 新增链接: https://freellmapihub.com/p/ovhcloud-ai-endpoints</description>
+      <pubDate>2026-12-23T20:53:28Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] chore(generated): regenerate derived files for 3e25cb3</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/b413a4087452a47e5e1acb4ec21fff7fac394c11</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:b413a4087452a47e5e1acb4ec21fff7fac394c11</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`b413a40`) | 新增链接: https://console.upstage.ai/docs/getting-started, https://console.upstage.ai/docs/guides/rate-limits, https://console.upstage.ai/docs/resources/faq.md</description>
+      <pubDate>2026-12-23T20:52:18Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store Discounts] Keeps: Cost Per Use Tracker</title>
+      <link>https://appstore-discounts.eyelly.me/us/6811795155?lang=en</link>
+      <guid isPermaLink="false">rss-appstore-us:fcd9e8a93949b8c1</guid>
+      <category>App Store Discounts</category>
+      <description>App Store Discounts (US): Keeps Pro: $39.99 → $29.99</description>
+      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store Discounts] Dino Rush</title>
+      <link>https://appstore-discounts.eyelly.me/us/396101698?lang=en</link>
+      <guid isPermaLink="false">rss-appstore-us:789678ddaef0058d</guid>
+      <category>App Store Discounts</category>
+      <description>App Store Discounts (US): Price: $1.99 → Free</description>
+      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store Discounts] Baby Sensory Signbook</title>
+      <link>https://appstore-discounts.eyelly.me/cn/1241383990?lang=zh-CN</link>
+      <guid isPermaLink="false">rss-appstore-cn:2af565345bd2dcab</guid>
+      <category>App Store Discounts</category>
+      <description>App Store Discounts (CN): 价格: ¥28.00 → 免费</description>
+      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store Discounts] 蜡烛人</title>
+      <link>https://appstore-discounts.eyelly.me/cn/1344655035?lang=zh-CN</link>
+      <guid isPermaLink="false">rss-appstore-cn:c917ad746f2dee51</guid>
+      <category>App Store Discounts</category>
+      <description>App Store Discounts (CN): 蜡烛人完整版: ¥30.00 → ¥18.00</description>
+      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
+    </item>
     <item>
       <title>[Free AI APIs] chore(generated): regenerate derived files for 375328c</title>
       <link>https://github.com/pacocartones/free-llm-api-hub/commit/0f4397935c7488cbea75fbea40e6df492e92a08e</link>
@@ -332,30 +404,6 @@
       <category>Free AI APIs</category>
       <description>OpenRouter Official Models API (Free Tier): Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0</description>
       <pubDate>2026-12-15T23:07:58Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Free Model: Recursive: Flint Latest (free)</title>
-      <link>https://openrouter.ai/~recursive/flint-latest</link>
-      <guid isPermaLink="false">api-openrouter-free:~recursive/flint-latest:free</guid>
-      <category>Free AI APIs</category>
-      <description>OpenRouter Official Models API (Free Tier): Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0</description>
-      <pubDate>2026-12-02T23:07:27Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Free Model: Recursive: Flint 1.1 (free)</title>
-      <link>https://openrouter.ai/recursive/flint-v1.1</link>
-      <guid isPermaLink="false">api-openrouter-free:recursive/flint-v1.1:free</guid>
-      <category>Free AI APIs</category>
-      <description>OpenRouter Official Models API (Free Tier): Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0</description>
-      <pubDate>2026-12-02T21:54:25Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Create README.md</title>
-      <link>https://github.com/hashirahmad/Best-always-free-tier-cloud-platforms/commit/2893d9710adcfbe90f7e72fa962381a4ad29af98</link>
-      <guid isPermaLink="false">gh-always-free-cloud:2893d9710adcfbe90f7e72fa962381a4ad29af98</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Best Always-Free Cloud Platforms: 仓库 `hashirahmad/Best-always-free-tier-cloud-platforms` 更新 (`2893d97`)</description>
-      <pubDate>2021-09-09T18:28:42Z</pubDate>
     </item>
   </channel>
 </rss>
