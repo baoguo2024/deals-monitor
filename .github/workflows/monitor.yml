@@ -1,0 +1,70 @@
+name: Deals Monitor
+
+on:
+  schedule:
+    # Run every 4 hours (UTC)
+    - cron: "15 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      test_notify:
+        description: "仅发送一条 Webhook 测试消息（验证钉钉/飞书/企业微信配置）"
+        required: false
+        type: boolean
+        default: false
+      no_notify:
+        description: "仅更新监控数据、README 和 feed.xml，不发送推送"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deals-monitor-run
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run deals monitor
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+        run: |
+          if [ "${{ inputs.test_notify }}" = "true" ]; then
+            python -m src.monitor --test-notify
+          elif [ "${{ inputs.no_notify }}" = "true" ]; then
+            python -m src.monitor --no-notify
+          else
+            python -m src.monitor
+          fi
+
+      - name: Commit updated state, README, and RSS feed
+        if: ${{ inputs.test_notify != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json data/latest_deals.json README.md feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(monitor): update deals snapshot [skip ci]"
+            git push
+          else
+            echo "No changes to commit."
+          fi

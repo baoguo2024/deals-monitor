@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Deals Monitor - AI / 开发资源 / 限免与优惠监控</title>
+    <link>https://github.com/baoguo2024/deals-monitor</link>
+    <description>自动追踪免费 AI 模型额度、开发者免费资源、App Store 限免以及自定义优惠网页变动。</description>
+    <lastBuildDate>Wed, 23 Dec 2026 04:27:03 +0000</lastBuildDate>
+    <item>
+      <title>[AI 免费额度] Merge pull request #1506 from pacocartones/test/pdf-text-exact</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/c93dc3f8aa06885874d552a84b1f50b60c0212d7</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:c93dc3f8aa06885874d552a84b1f50b60c0212d7</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`c93dc3f`)</description>
+      <pubDate>2026-12-23T02:21:14Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] Bass Modes Symmetry School</title>
+      <link>https://appstore-discounts.eyelly.me/cn/441142802?lang=zh-CN</link>
+      <guid isPermaLink="false">rss-appstore-cn:85da93d36507571c</guid>
+      <category>App Store 限免</category>
+      <description>App Store 限免/降价 (国区): 价格: ¥118.00 → ¥68.00</description>
+      <pubDate>2026-12-23T01:03:04.146Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] Bass Modes Symmetry School</title>
+      <link>https://appstore-discounts.eyelly.me/us/441142802?lang=en</link>
+      <guid isPermaLink="false">rss-appstore-us:a042d567d47d4282</guid>
+      <category>App Store 限免</category>
+      <description>App Store Discounts (美区): Price: $16.99 → $9.99</description>
+      <pubDate>2026-12-23T01:03:04.146Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] Earlet - All-Day Watch Agent</title>
+      <link>https://appstore-discounts.eyelly.me/us/6822574853?lang=en</link>
+      <guid isPermaLink="false">rss-appstore-us:d3fb01aea6d1c22c</guid>
+      <category>App Store 限免</category>
+      <description>App Store Discounts (美区): Take My Money · Monthly: $149.99 → $14.99</description>
+      <pubDate>2026-12-22T20:41:25.622Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] Earlet - All-Day Watch Agent</title>
+      <link>https://appstore-discounts.eyelly.me/us/6822574853?lang=en</link>
+      <guid isPermaLink="false">rss-appstore-us:8ac2ed9518a34079</guid>
+      <category>App Store 限免</category>
+      <description>App Store Discounts (美区): Take My Money · Once: $14.99 → $0.99</description>
+      <pubDate>2026-12-22T13:32:40.003Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] Merge pull request #336 from mnfst/skill/privacy-inpherio</title>
+      <link>https://github.com/mnfst/awesome-free-llm-apis/commit/6e244868c39cc2b2bad6006959caa4f32472a2fc</link>
+      <guid isPermaLink="false">gh-awesome-free-llm-apis:6e244868c39cc2b2bad6006959caa4f32472a2fc</guid>
+      <category>AI 免费额度</category>
+      <description>Awesome Free LLM APIs: 仓库 `mnfst/awesome-free-llm-apis` 更新 (`6e24486`)</description>
+      <pubDate>2026-12-22T13:07:43Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] Name Inpherio in the skill's privacy guidance</title>
+      <link>https://github.com/mnfst/awesome-free-llm-apis/commit/382204af21c6905eee392dddb53688a899f1d98b</link>
+      <guid isPermaLink="false">gh-awesome-free-llm-apis:382204af21c6905eee392dddb53688a899f1d98b</guid>
+      <category>AI 免费额度</category>
+      <description>Awesome Free LLM APIs: 仓库 `mnfst/awesome-free-llm-apis` 更新 (`382204a`)</description>
+      <pubDate>2026-12-22T13:02:07Z</pubDate>
+    </item>
+    <item>
+      <title>[开发/云服务免费资源] enough with the form hosts</title>
+      <link>https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751</link>
+      <guid isPermaLink="false">gh-free-for-dev:a8a18b8270d4e321854dc3aeeb57914ac733d751</guid>
+      <category>开发/云服务免费资源</category>
+      <description>Free For Dev: 仓库 `ripienaar/free-for-dev` 更新 (`a8a18b8`)</description>
+      <pubDate>2026-12-22T09:26:37Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] 足迹-时光轨迹·每日轨迹·记录一生轨迹·GPS</title>
+      <link>https://appstore-discounts.eyelly.me/cn/6752662508?lang=zh-CN</link>
+      <guid isPermaLink="false">rss-appstore-cn:85b8d83c088543db</guid>
+      <category>App Store 限免</category>
+      <description>App Store 限免/降价 (国区): 价格: ¥8.00 → ¥1.00</description>
+      <pubDate>2026-12-22T05:41:49.915Z</pubDate>
+    </item>
+    <item>
+      <title>[开发/云服务免费资源] Merge pull request #5404 from ShashankS1011/fix/update-google-ai-studio-free-tier</title>
+      <link>https://github.com/ripienaar/free-for-dev/commit/ed92e61c895c7eb2cfd199c22829440f83aa4e04</link>
+      <guid isPermaLink="false">gh-free-for-dev:ed92e61c895c7eb2cfd199c22829440f83aa4e04</guid>
+      <category>开发/云服务免费资源</category>
+      <description>Free For Dev: 仓库 `ripienaar/free-for-dev` 更新 (`ed92e61`)</description>
+      <pubDate>2026-12-21T20:07:27Z</pubDate>
+    </item>
+    <item>
+      <title>[App Store 限免] Moment Pro Camera II</title>
+      <link>https://appstore-discounts.eyelly.me/cn/6748837351?lang=zh-CN</link>
+      <guid isPermaLink="false">rss-appstore-cn:b7b3c8443340434f</guid>
+      <category>App Store 限免</category>
+      <description>App Store 限免/降价 (国区): Lifetime: ¥168.00 → ¥148.00</description>
+      <pubDate>2026-12-20T16:52:53.097Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] Adopt MITNC-1.0 for original work and add README license badges</title>
+      <link>https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2</link>
+      <guid isPermaLink="false">gh-free-llm-cn:dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Provider (含国内): 仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`dbf7c9c`)</description>
+      <pubDate>2026-12-20T06:11:27Z</pubDate>
+    </item>
+    <item>
+      <title>[AI 免费额度] List Gemini Helium free access and sync Helium and Glimmer 1.5 prices</title>
+      <link>https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/75654b2c09417544b49a46cd0f192e31b8762528</link>
+      <guid isPermaLink="false">gh-free-llm-cn:75654b2c09417544b49a46cd0f192e31b8762528</guid>
+      <category>AI 免费额度</category>
+      <description>Free LLM API Provider (含国内): 仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`75654b2`)</description>
+      <pubDate>2026-12-19T13:00:45Z</pubDate>
+    </item>
+    <item>
+      <title>[开发/云服务免费资源] Create README.md</title>
+      <link>https://github.com/hashirahmad/Best-always-free-tier-cloud-platforms/commit/2893d9710adcfbe90f7e72fa962381a4ad29af98</link>
+      <guid isPermaLink="false">gh-always-free-cloud:2893d9710adcfbe90f7e72fa962381a4ad29af98</guid>
+      <category>开发/云服务免费资源</category>
+      <description>Best Always-Free Cloud Platforms: 仓库 `hashirahmad/Best-always-free-tier-cloud-platforms` 更新 (`2893d97`)</description>
+      <pubDate>2021-09-09T18:28:42Z</pubDate>
+    </item>
+  </channel>
+</rss>
