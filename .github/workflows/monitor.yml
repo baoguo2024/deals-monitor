@@ -47,13 +47,15 @@ jobs:
       - name: Initialize orphan gh-pages directory if missing
         if: ${{ inputs.test_notify != true }}
         run: |
-          if [ ! -d "_site/.git" ]; then
-            mkdir -p _site
-            cd _site
+          mkdir -p _site
+          cd _site
+          if [ ! -d ".git" ]; then
             git init -b gh-pages
             git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-            touch .nojekyll
+          elif ! git rev-parse --verify HEAD >/dev/null 2>&1; then
+            git checkout -B gh-pages
           fi
+          touch .nojekyll
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -99,7 +101,7 @@ jobs:
           git add .nojekyll index.html feed.xml data/
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): update dashboard and deals snapshot"
-            git push origin gh-pages
+            git push origin HEAD:gh-pages
           else
             echo "No changes to publish."
           fi
