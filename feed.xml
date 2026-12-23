@@ -4,7 +4,31 @@
     <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Deals Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>Open-source radar tracking free LLM API tiers, cloud free tiers, App Store discounts, and pricing page diffs.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 12:08:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:15:47 +0000</lastBuildDate>
+    <item>
+      <title>[Free AI APIs] chore(generated): regenerate derived files for 375328c</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/0f4397935c7488cbea75fbea40e6df492e92a08e</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:0f4397935c7488cbea75fbea40e6df492e92a08e</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`0f43979`) | 新增链接: https://freellmapihub.com/collections/anonymous-access, https://gen.pollinations.ai/docs, https://pollinations.ai/terms</description>
+      <pubDate>2026-12-23T17:16:11Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Merge pull request #1533 from pacocartones/data/pollinations-anonymous</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/375328c7f22eacf12584610d4d90365a609a0a4d</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:375328c7f22eacf12584610d4d90365a609a0a4d</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`375328c`) | 新增链接: https://gen.pollinations.ai/llms-full.txt</description>
+      <pubDate>2026-12-23T17:14:02Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] docs: add the changelog fragment for Pollinations</title>
+      <link>https://github.com/pacocartones/free-llm-api-hub/commit/4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f</link>
+      <guid isPermaLink="false">gh-free-llm-api-hub:4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f</guid>
+      <category>Free AI APIs</category>
+      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`4e1bbba`)</description>
+      <pubDate>2026-12-23T17:12:06Z</pubDate>
+    </item>
     <item>
       <title>[App Store Discounts] Door Kickers 2</title>
       <link>https://appstore-discounts.eyelly.me/us/6817019580?lang=en</link>

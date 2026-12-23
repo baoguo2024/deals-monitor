@@ -1,5 +1,38 @@
 [
   {
+    "id": "gh-free-llm-api-hub:0f4397935c7488cbea75fbea40e6df492e92a08e",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "chore(generated): regenerate derived files for 375328c",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/0f4397935c7488cbea75fbea40e6df492e92a08e",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`0f43979`) | 新增链接: https://freellmapihub.com/collections/anonymous-access, https://gen.pollinations.ai/docs, https://pollinations.ai/terms",
+    "published_at": "2026-12-23T17:16:11Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:375328c7f22eacf12584610d4d90365a609a0a4d",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "Merge pull request #1533 from pacocartones/data/pollinations-anonymous",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/375328c7f22eacf12584610d4d90365a609a0a4d",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`375328c`) | 新增链接: https://gen.pollinations.ai/llms-full.txt",
+    "published_at": "2026-12-23T17:14:02Z"
+  },
+  {
+    "id": "gh-free-llm-api-hub:4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f",
+    "source_id": "gh-free-llm-api-hub",
+    "source_name": "Free LLM API Hub",
+    "category": "Free AI APIs",
+    "origin": "community",
+    "title": "docs: add the changelog fragment for Pollinations",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/commit/4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f",
+    "summary": "仓库 `pacocartones/free-llm-api-hub` 更新 (`4e1bbba`)",
+    "published_at": "2026-12-23T17:12:06Z"
+  },
+  {
     "id": "rss-appstore-us:6bed8b7039c49809",
     "source_id": "rss-appstore-us",
     "source_name": "App Store Discounts (US)",

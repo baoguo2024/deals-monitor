@@ -9,8 +9,11 @@
       ]
     },
     "gh-free-llm-api-hub": {
-      "last_sha": "2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847",
+      "last_sha": "0f4397935c7488cbea75fbea40e6df492e92a08e",
       "seen_shas": [
+        "0f4397935c7488cbea75fbea40e6df492e92a08e",
+        "375328c7f22eacf12584610d4d90365a609a0a4d",
+        "4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f",
         "2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847",
         "de1fdbbba50995276d1c50646bb3dbe57d30d9fe",
         "185c05ab5dcf80b7317cab1f95aa6b8fd261d27d"
@@ -85,20 +88,22 @@
     },
     "rss-openai-news": {
       "seen_ids": [
+        "https://openai.com/index/animating-worlds",
         "https://openai.com/index/chatgpt-financial-services-updates",
         "https://openai.com/index/openai-safety-cases-update",
         "https://openai.com/index/opening-an-openai-office-in-canada",
         "https://openai.com/index/voyager",
         "https://openai.com/index/gpt-ada-physics",
         "https://openai.com/index/next-generation-game-development",
-        "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
         "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
         "https://openai.com/index/human-oversight-of-ai-research",
         "https://openai.com/index/how-we-built-intelligent-ui"
       ]
     },
     "rss-github-changelog": {
       "seen_ids": [
+        "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
         "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
         "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
         "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
