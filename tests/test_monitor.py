@@ -14,6 +14,7 @@ from src.fetchers.free_models_api import (
 )
 from src.fetchers.github_repos import _is_noisy_commit
 from src.fetchers.rss_feeds import parse_feed
+from src.fetchers.telegram_channels import parse_telegram_channel_html
 from src.fetchers.web_watch import extract_clean_lines, summarize_diff
 from src.notifiers import (
     _sign_dingtalk,
@@ -39,12 +40,33 @@ class TestDealsMonitor(unittest.TestCase):
             "appstore_watches",
             "github_repos",
             "rss_feeds",
+            "telegram_channels",
             "web_watches",
         )
         for sec in sections:
             self.assertIn(sec, data)
-        ids = [s["id"] for section in sections for s in data[section]]
+        all_sources = [s for section in sections for s in data[section]]
+        ids = [s["id"] for s in all_sources]
         self.assertEqual(len(ids), len(set(ids)), "Source IDs must be unique")
+        for s in all_sources:
+            self.assertEqual(
+                s.get("origin"),
+                "first-party",
+                f"Default source {s['id']} must be first-party",
+            )
+
+    def test_telegram_channel_parser(self) -> None:
+        sample_html = """
+        <div class="tgme_widget_message" data-post="openai_demo/101">
+          <div class="tgme_widget_message_text">Free API credits promo!<br>Use code TEST</div>
+          <time datetime="2026-12-24T01:00:00+00:00"></time>
+        </div>
+        """
+        posts = parse_telegram_channel_html(sample_html)
+        self.assertEqual(len(posts), 1)
+        self.assertEqual(posts[0]["post_id"], "openai_demo/101")
+        self.assertEqual(posts[0]["url"], "https://t.me/openai_demo/101")
+        self.assertIn("Free API credits promo!", posts[0]["summary"])
 
     def test_first_party_parsers(self) -> None:
         or_models = parse_openrouter_free_models(
@@ -85,7 +107,7 @@ class TestDealsMonitor(unittest.TestCase):
             }
         )
         self.assertEqual(len(oc_models), 1)
-        self.assertEqual(oc_models[0]["model_id"], "demo-free")
+        self.assertEqual(oc_models[0]["model_id"], "opencode-go/demo-free")
 
         apple = parse_itunes_lookup(
             {
@@ -202,9 +224,26 @@ class TestDealsMonitor(unittest.TestCase):
             self.assertIn("New Free Tier", feed_text)
 
             dashboard = root / "index.html"
-            write_html_dashboard(dashboard, items, updated_at="2026-12-23T04:00:00Z", source_count=10)
+            write_html_dashboard(
+                dashboard,
+                items,
+                updated_at="2026-12-23T04:00:00Z",
+                source_count=35,
+                free_models=[
+                    {
+                        "provider": "OpenRouter",
+                        "model_id": "demo/model-a:free",
+                        "name": "Demo Free",
+                        "context": "128K",
+                        "url": "https://openrouter.ai/demo/model-a",
+                    }
+                ],
+                health={"ok_sources": 35, "total_sources": 35},
+            )
             html_text = dashboard.read_text(encoding="utf-8")
             self.assertIn("Deals Monitor", html_text)
+            self.assertIn("demo/model-a:free", html_text)
+            self.assertIn("35 / 35 OK", html_text)
             self.assertNotIn("New Free Tier </script>", html_text)
             self.assertIn("<\\/script>", html_text)
 

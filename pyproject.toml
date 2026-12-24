@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "deals-monitor"
-version = "0.2.0"
-description = "Zero-dependency open-source radar for free LLM APIs, cloud free tiers, App Store discounts, and pricing page changes."
+version = "0.3.0"
+description = "100% first-party, zero-dependency open-source radar for live $0 LLM APIs, cloud free tiers, App Store prices, and official pricing diffs."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

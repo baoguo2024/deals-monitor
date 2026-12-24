@@ -71,10 +71,10 @@ def write_rss_feed(
     """Generate a valid RSS 2.0 XML file for any RSS reader."""
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = "Deals Monitor — Free AI APIs, Cloud Free Tiers & Deals Radar"
+    ET.SubElement(channel, "title").text = "Deals Monitor — 100% First-Party AI, Cloud & Pricing Radar"
     ET.SubElement(channel, "link").text = site_url
     ET.SubElement(channel, "description").text = (
-        "Open-source radar tracking free LLM API tiers, cloud free tiers, App Store discounts, and pricing page diffs."
+        "100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs."
     )
     ET.SubElement(channel, "lastBuildDate").text = datetime.now(timezone.utc).strftime(
         "%a, %d %b %Y %H:%M:%S +0000"
@@ -82,7 +82,7 @@ def write_rss_feed(
 
     for item in items[:max_items]:
         node = ET.SubElement(channel, "item")
-        cat = item.get("category", "Deal")
+        cat = item.get("category", "Update")
         title = item.get("title", "Update")
         ET.SubElement(node, "title").text = f"[{cat}] {title}"
         ET.SubElement(node, "link").text = item.get("url", site_url)
@@ -106,20 +106,27 @@ def write_html_dashboard(
     updated_at: str,
     source_count: int = 0,
     repo_url: str = DEFAULT_REPO_URL,
+    free_models: list[dict[str, Any]] | None = None,
+    health: dict[str, Any] | None = None,
 ) -> None:
     """Generate a zero-dependency responsive static dashboard for GitHub Pages."""
-    # Prevent closing </script> tags in embedded JSON payload.
-    safe_json = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
+    models = free_models or []
+    safe_items_json = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
+    safe_models_json = json.dumps(models, ensure_ascii=False).replace("</", "<\\/")
     safe_updated = html.escape(updated_at)
     safe_repo = html.escape(repo_url)
+
+    ok_sources = (health or {}).get("ok_sources", source_count)
+    total_sources = (health or {}).get("total_sources", source_count)
+    health_color = "var(--green)" if ok_sources == total_sources else "#f59e0b"
 
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Pricing Radar</title>
-  <meta name="description" content="Open-source automated monitor for free LLM API tiers, cloud free resources, App Store discounts, and pricing page changes." />
+  <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
+  <meta name="description" content="100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page changes." />
   <link rel="alternate" type="application/rss+xml" title="Deals Monitor RSS" href="./feed.xml" />
   <style>
     :root {{
@@ -132,6 +139,7 @@ def write_html_dashboard(
       --accent: #3b82f6;
       --accent-soft: rgba(59, 130, 246, 0.16);
       --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.15);
       --radius: 12px;
     }}
     [data-theme="light"] {{
@@ -144,6 +152,7 @@ def write_html_dashboard(
       --accent: #2563eb;
       --accent-soft: rgba(37, 99, 235, 0.1);
       --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.12);
     }}
     * {{ box-sizing: border-box; }}
     body {{
@@ -154,7 +163,7 @@ def write_html_dashboard(
       line-height: 1.55;
     }}
     .wrap {{
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 28px 18px 64px;
     }}
@@ -171,10 +180,18 @@ def write_html_dashboard(
       font-size: 1.75rem;
       letter-spacing: -0.02em;
     }}
+    h2 {{
+      margin: 28px 0 12px;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }}
     .subtitle {{
       margin: 0;
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }}
     .actions {{
       display: flex;
@@ -192,7 +209,7 @@ def write_html_dashboard(
       background: var(--surface);
       color: var(--text);
       text-decoration: none;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 500;
       cursor: pointer;
     }}
@@ -205,9 +222,9 @@ def write_html_dashboard(
     .btn-primary:hover {{ opacity: 0.92; background: var(--accent); }}
     .stats {{
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }}
     .stat-card {{
       background: var(--surface);
@@ -215,14 +232,75 @@ def write_html_dashboard(
       border-radius: var(--radius);
       padding: 14px 16px;
     }}
-    .stat-label {{ color: var(--muted); font-size: 0.8rem; }}
+    .stat-label {{ color: var(--muted); font-size: 0.78rem; }}
     .stat-value {{ font-size: 1.25rem; font-weight: 700; margin-top: 2px; }}
+    .models-grid {{
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 10px;
+      margin-bottom: 28px;
+    }}
+    .model-card {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }}
+    .model-top {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+    }}
+    .model-name {{
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--text);
+      text-decoration: none;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }}
+    .model-name:hover {{ color: var(--accent); }}
+    .model-id-row {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 8px;
+    }}
+    .model-id {{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }}
+    .copy-btn {{
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 0.74rem;
+      cursor: pointer;
+    }}
+    .copy-btn:hover {{ border-color: var(--accent); color: var(--accent); }}
     .controls {{
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       align-items: center;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }}
     .search {{
       flex: 1 1 240px;
@@ -238,7 +316,7 @@ def write_html_dashboard(
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }}
     .chip {{
       padding: 6px 12px;
@@ -289,7 +367,7 @@ def write_html_dashboard(
     .badge-first-party {{
       padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(16, 185, 129, 0.15);
+      background: var(--green-soft);
       color: var(--green);
       font-weight: 600;
     }}
@@ -316,7 +394,7 @@ def write_html_dashboard(
     }}
     .empty {{
       text-align: center;
-      padding: 40px 20px;
+      padding: 36px 20px;
       color: var(--muted);
       border: 1px dashed var(--border);
       border-radius: var(--radius);
@@ -335,11 +413,12 @@ def write_html_dashboard(
     <header>
       <div>
         <h1>Deals Monitor</h1>
-        <p class="subtitle">Open-source radar for free LLM APIs, cloud free tiers, App Store discounts &amp; pricing diffs.</p>
+        <p class="subtitle">100% first-party open-source radar for live $0 LLM APIs, cloud free tiers, App Store prices &amp; official pricing diffs.</p>
       </div>
       <div class="actions">
         <a class="btn" href="./feed.xml" target="_blank" rel="noopener">RSS Feed</a>
-        <a class="btn" href="./data/latest_deals.json" target="_blank" rel="noopener">JSON API</a>
+        <a class="btn" href="./data/free_models.json" target="_blank" rel="noopener">Free Models JSON</a>
+        <a class="btn" href="./data/latest_deals.json" target="_blank" rel="noopener">Updates JSON</a>
         <button class="btn" id="themeBtn" type="button">Theme</button>
         <a class="btn btn-primary" href="{safe_repo}" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -347,33 +426,47 @@ def write_html_dashboard(
 
     <section class="stats">
       <div class="stat-card">
-        <div class="stat-label">Tracked Updates</div>
-        <div class="stat-value" id="statTotal">{len(items)}</div>
+        <div class="stat-label">Live $0 Free Models</div>
+        <div class="stat-value" style="color:var(--green)">{len(models)}</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Active Sources</div>
-        <div class="stat-value">{source_count}</div>
+        <div class="stat-label">Official Sources Health</div>
+        <div class="stat-value" style="color:{health_color}">{ok_sources} / {total_sources} OK</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Tracked Updates</div>
+        <div class="stat-value">{len(items)}</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">Last Sync (UTC)</div>
-        <div class="stat-value" style="font-size:0.95rem">{safe_updated}</div>
+        <div class="stat-value" style="font-size:0.92rem">{safe_updated}</div>
       </div>
     </section>
 
+    <section id="freeModelsSection">
+      <h2>
+        <span>Live $0 Free LLM Models (Direct Official APIs)</span>
+        <span class="badge-first-party">Auto-verified every 30 min</span>
+      </h2>
+      <div class="models-grid" id="modelsGrid"></div>
+    </section>
+
+    <h2><span>Recent Official Updates &amp; Pricing Changes</span></h2>
     <div class="controls">
-      <input class="search" id="searchInput" type="search" placeholder="Search deals, models, apps, or sources..." aria-label="Search deals" />
+      <input class="search" id="searchInput" type="search" placeholder="Search updates, models, providers, or pricing diffs..." aria-label="Search updates" />
     </div>
     <div class="chips" id="chips"></div>
     <main class="list" id="list"></main>
 
     <footer>
       Powered by <a href="{safe_repo}" target="_blank" rel="noopener">baoguo2024/deals-monitor</a> ·
-      Zero-dependency Python + GitHub Actions · MIT License
+      100% First-Party Sources · Zero-Dependency Python + GitHub Actions · MIT License
     </footer>
   </div>
 
   <script>
-    const ITEMS = {safe_json};
+    const ITEMS = {safe_items_json};
+    const FREE_MODELS = {safe_models_json};
     let activeCategory = "ALL";
     let query = "";
 
@@ -392,6 +485,45 @@ def write_html_dashboard(
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+    }}
+
+    function renderFreeModels() {{
+      const section = document.getElementById("freeModelsSection");
+      const grid = document.getElementById("modelsGrid");
+      if (!FREE_MODELS.length) {{
+        section.style.display = "none";
+        return;
+      }}
+      grid.innerHTML = FREE_MODELS.map((m, idx) => {{
+        const safeUrl = /^https?:\\/\\//i.test(m.url || "") ? escapeHtml(m.url) : "#";
+        const ctx = m.context ? `<span class="source">${{escapeHtml(m.context)}}</span>` : "";
+        return `
+          <div class="model-card">
+            <div class="model-top">
+              <span class="badge-first-party">${{escapeHtml(m.provider || "Official")}}</span>
+              ${{ctx}}
+            </div>
+            <a class="model-name" href="${{safeUrl}}" target="_blank" rel="noopener noreferrer" title="${{escapeHtml(m.name)}}">${{escapeHtml(m.name)}}</a>
+            <div class="model-id-row">
+              <span class="model-id" title="${{escapeHtml(m.model_id)}}">${{escapeHtml(m.model_id)}}</span>
+              <button class="copy-btn" type="button" data-copy-idx="${{idx}}">Copy ID</button>
+            </div>
+          </div>
+        `;
+      }}).join("");
+
+      grid.querySelectorAll(".copy-btn").forEach(btn => {{
+        btn.addEventListener("click", async () => {{
+          const m = FREE_MODELS[Number(btn.getAttribute("data-copy-idx"))];
+          if (!m) return;
+          try {{
+            await navigator.clipboard.writeText(m.model_id);
+            const prev = btn.textContent;
+            btn.textContent = "Copied!";
+            setTimeout(() => {{ btn.textContent = prev; }}, 1200);
+          }} catch (_) {{}}
+        }});
+      }});
     }}
 
     function renderChips() {{
@@ -440,7 +572,7 @@ def write_html_dashboard(
           return `
             <article class="card">
               <div class="meta">
-                <span class="badge">${{escapeHtml(item.category || "Deal")}}</span>
+                <span class="badge">${{escapeHtml(item.category || "Update")}}</span>
                 ${{originBadge}}
                 <span class="source">${{escapeHtml(item.source_name || "")}}</span>
                 <span>${{escapeHtml(ts)}}</span>
@@ -458,6 +590,7 @@ def write_html_dashboard(
       renderList();
     }});
 
+    renderFreeModels();
     renderChips();
     renderList();
   </script>

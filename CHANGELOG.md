@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.0] - 2026-12-24
+
+### Added
+- **100% Official First-Party Default Sources (35 Live Sources)**: Removed all third-party community lists from the default config and expanded official pricing/free-tier/perk coverage to 35 verified official endpoints (OpenRouter, OpenCode Go, Google Gemini, OpenAI, Anthropic, DeepSeek, Groq, Mistral, xAI, Cloudflare Workers/R2/D1, Oracle Cloud Always Free, Vercel, Netlify, Render, Fly.io, Supabase, Neon, Turso, Upstash, Resend, JetBrains OSS, GitHub, Hugging Face, and Apple App Store US/CN).
+- **Live `$0` Free LLM Models Quick-Copy Section**: Automatically publishes `data/free_models.json` and renders an interactive 1-click **Copy ID** card grid at the top of the GitHub Pages dashboard.
+- **Automated Source Health Telemetry**: Exports `data/health.json` and displays real-time `OK / Total` source health right on the dashboard.
+- **Private Social / Custom RSS Secret Support (`PRIVATE_RSS_FEEDS_JSON`)**: Monitor official X/Twitter accounts via a self-hosted RSSHub (`docker/rsshub/docker-compose.yml` included) — private feeds notify your webhooks only and never leak URLs or items onto public `gh-pages`.
+- **Zero-Auth Public Telegram Channel Fetcher** (`src/fetchers/telegram_channels.py`).
+- Upgraded GitHub Actions workflows to `actions/checkout@v7` and `actions/setup-python@v7` (clean Node 24 runtime, zero deprecation warnings).
+
 ## [0.2.0] - 2026-12-23
 
 ### Added

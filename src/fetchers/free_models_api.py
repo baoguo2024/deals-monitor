@@ -32,7 +32,7 @@ def parse_openrouter_free_models(payload: dict[str, Any]) -> list[dict[str, Any]
                 continue
             name = str(m.get("name") or mid).strip()
             ctx = m.get("context_length")
-            ctx_label = f"{int(ctx) // 1000}K context" if isinstance(ctx, (int, float)) and ctx >= 1000 else ""
+            ctx_label = f"{int(ctx) // 1000}K" if isinstance(ctx, (int, float)) and ctx >= 1000 else ""
             created = m.get("created")
             published_at = ""
             if isinstance(created, (int, float)) and created > 0:
@@ -41,11 +41,19 @@ def parse_openrouter_free_models(payload: dict[str, Any]) -> list[dict[str, Any]
                 )
             free_models.append(
                 {
+                    "provider": "OpenRouter",
                     "model_id": mid,
                     "name": name,
+                    "context": ctx_label,
                     "url": f"https://openrouter.ai/{mid.split(':', 1)[0]}",
                     "summary": " · ".join(
-                        p for p in [f"Model ID: {mid}", ctx_label, "Prompt $0 / Completion $0"] if p
+                        p
+                        for p in [
+                            f"Model ID: {mid}",
+                            f"{ctx_label} context" if ctx_label else "",
+                            "Prompt $0 / Completion $0",
+                        ]
+                        if p
                     ),
                     "published_at": published_at,
                 }
@@ -69,8 +77,16 @@ def parse_opencode_go_free_models(payload: dict[str, Any]) -> list[dict[str, Any
         text_cost = cost.get("text") if isinstance(cost, dict) else None
         is_free = False
         if isinstance(text_cost, dict):
-            inp = (text_cost.get("input") or {}).get("price") if isinstance(text_cost.get("input"), dict) else None
-            out = (text_cost.get("output") or {}).get("price") if isinstance(text_cost.get("output"), dict) else None
+            inp = (
+                (text_cost.get("input") or {}).get("price")
+                if isinstance(text_cost.get("input"), dict)
+                else None
+            )
+            out = (
+                (text_cost.get("output") or {}).get("price")
+                if isinstance(text_cost.get("output"), dict)
+                else None
+            )
             is_free = _is_zero_price(inp) and _is_zero_price(out)
         elif "free" in mid.lower():
             is_free = True
@@ -80,6 +96,9 @@ def parse_opencode_go_free_models(payload: dict[str, Any]) -> list[dict[str, Any
 
         name = str(m.get("name") or mid).strip()
         desc = str(m.get("description") or "").strip()
+        limit = m.get("limit") or {}
+        ctx = limit.get("context") if isinstance(limit, dict) else None
+        ctx_label = f"{int(ctx) // 1000}K" if isinstance(ctx, (int, float)) and ctx >= 1000 else ""
         created = m.get("created")
         published_at = ""
         if isinstance(created, (int, float)) and created > 0:
@@ -88,8 +107,10 @@ def parse_opencode_go_free_models(payload: dict[str, Any]) -> list[dict[str, Any
             )
         free_models.append(
             {
-                "model_id": mid,
+                "provider": "OpenCode Go",
+                "model_id": f"opencode-go/{mid}",
                 "name": name,
+                "context": ctx_label,
                 "url": "https://opencode.ai/docs/console/go/",
                 "summary": (desc[:160] if desc else f"Free model on OpenCode Go: {mid}"),
                 "published_at": published_at,
@@ -103,8 +124,8 @@ def check_free_models_api(
     source: dict[str, Any],
     prev_state: dict[str, Any] | None,
     timeout: int = 20,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
-    """Return (notify_items, history_items, new_state) for a first-party free-models JSON API."""
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]]]:
+    """Return (notify_items, history_items, new_state, live_models) for a first-party free-models API."""
     provider = source.get("provider", "openrouter").lower()
     payload = fetch_json(source["url"], timeout=timeout)
 
@@ -147,5 +168,5 @@ def check_free_models_api(
 
     if is_baseline:
         seed_limit = int(source.get("seed_items", 3))
-        return [], new_items[:seed_limit], new_state
-    return new_items, new_items, new_state
+        return [], new_items[:seed_limit], new_state, models
+    return new_items, new_items, new_state, models

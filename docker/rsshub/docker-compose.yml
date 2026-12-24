@@ -1,0 +1,33 @@
+# Optional self-hosted RSSHub stack (e.g. for your Oracle VPS) to turn official X accounts
+# into private RSS feeds and pass them via GitHub Secret `PRIVATE_RSS_FEEDS_JSON`.
+#
+# Usage:
+#   1. Copy .env.example -> .env and set TWITTER_AUTH_TOKEN (use a dedicated secondary X account!)
+#      plus a strong RSSHUB_ACCESS_KEY so only your deals-monitor can read your RSSHub.
+#   2. docker compose up -d
+#   3. Add PRIVATE_RSS_FEEDS_JSON in GitHub Actions Secrets:
+#      [{"id":"x-openai","name":"@OpenAIDevs (X)","category":"Official Social","url":"https://your-vps/twitter/user/OpenAIDevs?key=YOUR_KEY","include_keywords":["free","credit","promo","codex","pricing"]}]
+
+services:
+  rsshub:
+    image: diygod/rsshub:chromium-bundled
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1200:1200"
+    environment:
+      NODE_ENV: production
+      CACHE_TYPE: redis
+      REDIS_URL: redis://redis:6379/
+      ACCESS_KEY: ${RSSHUB_ACCESS_KEY:-change-me-to-a-strong-random-key}
+      TWITTER_AUTH_TOKEN: ${TWITTER_AUTH_TOKEN:-}
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:

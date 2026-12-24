@@ -6,14 +6,14 @@
 
 ## 核心特性
 
-- **17 个一手官方直抓源 + 7 个开源社区兜底源**：
-  - **一手免费大模型 API 直抓**：直连 OpenRouter、OpenCode Go 官方 Models API，上新 `$0` 免费模型第一时间发现；
-  - **苹果官方 iTunes API 直查**：直接向苹果官方接口查美区/国区 App 实时价格，降价或限免立刻告警；
-  - **各大 AI 与云厂商官方定价/更新日志直抓**：覆盖 Google Gemini、OpenAI Codex / OSS、Anthropic Claude、DeepSeek、Cloudflare Workers、GitHub Changelog、Hugging Face Blog；
-  - **开源情报库兜底**：同步追踪 `awesome-free-llm-apis`、`free-llm-api-hub`、`free-for-dev` 等高星开源清单。
-- **零第三方依赖**：纯 Python 3.10+ 标准库实现，启动快、免维护。
-- **代码与数据分支彻底隔离**：主分支 `main` 仅保存干净的源代码与配置，自动抓取的数据、RSS 与网页看板统一发布在 `gh-pages` 分支，**无变动时不产生空提交**。
-- **内置在线静态看板**：自动生成支持搜索、分类筛选、`First-Party` 一手来源徽章、深浅色切换的 GitHub Pages 网页看板。
+- **100% 官方一手源（已剔除全部第三方社区搬运清单，实测 35 个官方源全通）**：
+  - **一手 `$0` 免费大模型 API 直抓（2 个）**：直连 OpenRouter、OpenCode Go 官方 Models API，并在看板顶部生成**一键复制 Model ID 的实时免费模型总表**（`data/free_models.json`）；
+  - **各大 AI、云主机、数据库与开源福利官网 Diff 直抓（28 个）**：覆盖 Google Gemini / AI Ultra / AI Studio、OpenAI Codex / OSS、Anthropic Claude、DeepSeek、Groq、Mistral、xAI、OpenCode Go、Cloudflare Workers/R2/D1、Oracle Cloud Always Free、Vercel、Netlify、Render、Fly.io、Supabase、Neon、Turso、Upstash、Resend、JetBrains OSS、GitHub；
+  - **官方一手 RSS（3 个）**：OpenAI Official News、GitHub Official Changelog、Hugging Face Blog（带关键词降噪）；
+  - **苹果官方 iTunes API 直查（2 个，美区 + 国区）**：实时盯指定 App ID 降价或限免。
+- **支持私有社媒源（如自建 RSSHub 监控官方 X）**：通过 GitHub Secret `PRIVATE_RSS_FEEDS_JSON` 传入私有 RSS（附 [`docker/rsshub/docker-compose.yml`](./docker/rsshub/docker-compose.yml) 一键部署模板），私有源告警**仅推你自己的群机器人，绝不泄露到公开看板或 `gh-pages`**；另内置免登录 Telegram 公开频道抓取器。
+- **自动源健康巡检**：每次运行生成 `data/health.json` 并在看板实时展示 `OK / Total` 健康状态。
+- **零第三方依赖 & 主分支纯净**：纯 Python 3.10+ 标准库，自动数据仅推送到 `gh-pages` 分支，无变动时不产生空提交。
 - **7 大推送渠道开箱即用**：
   - 国内：**钉钉（支持加签）**、**飞书（支持签名校验）**、**企业微信**
   - 海外/通用：**Telegram**、**Discord**、**ntfy**、**通用 JSON Webhook**（可直接对接 n8n / Make）

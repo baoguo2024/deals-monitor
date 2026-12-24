@@ -1,13 +1,13 @@
 {
   "settings": {
-    "max_history_items": 120,
+    "max_history_items": 150,
     "max_items_per_notification": 12,
     "request_timeout_sec": 20
   },
   "free_models_apis": [
     {
       "id": "api-openrouter-free",
-      "name": "OpenRouter Official Models API (Free Tier)",
+      "name": "OpenRouter Official Models API",
       "category": "Free AI APIs",
       "origin": "first-party",
       "provider": "openrouter",
@@ -17,7 +17,7 @@
     },
     {
       "id": "api-opencode-go-free",
-      "name": "OpenCode Go Official Models API (Free Models)",
+      "name": "OpenCode Go Official Models API",
       "category": "Free AI APIs",
       "origin": "first-party",
       "provider": "opencode-go",
@@ -30,7 +30,7 @@
     {
       "id": "apple-direct-us",
       "name": "Apple App Store Official API (US)",
-      "category": "App Store Discounts",
+      "category": "App Store Prices",
       "origin": "first-party",
       "country": "us",
       "enabled": true,
@@ -45,7 +45,7 @@
     {
       "id": "apple-direct-cn",
       "name": "Apple App Store Official API (CN)",
-      "category": "App Store Discounts",
+      "category": "App Store Prices",
       "origin": "first-party",
       "country": "cn",
       "enabled": true,
@@ -61,7 +61,7 @@
     {
       "id": "web-google-ai-connect",
       "name": "Google AI Ultra Coding Agents Pilot",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://ai.dev/connect",
       "enabled": true,
@@ -72,7 +72,7 @@
     {
       "id": "web-google-ai-plans",
       "name": "Google AI Studio Plans & API Credits",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://aistudio.google.com/docs/google-ai-plans",
       "enabled": true,
@@ -83,7 +83,7 @@
     {
       "id": "web-gemini-api-pricing",
       "name": "Google Gemini API Official Pricing",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://aistudio.google.com/docs/pricing.md",
       "enabled": true,
@@ -105,7 +105,7 @@
     {
       "id": "web-openai-codex-pricing",
       "name": "OpenAI ChatGPT Work & Codex Pricing",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://learn.chatgpt.com/docs/pricing.md",
       "enabled": true,
@@ -114,20 +114,9 @@
       ]
     },
     {
-      "id": "web-openai-codex-oss",
-      "name": "OpenAI Codex for Open Source Program",
-      "category": "Cloud & Dev Free Tiers",
-      "origin": "first-party",
-      "url": "https://developers.openai.com/community/codex-for-oss",
-      "enabled": true,
-      "ignore_patterns": [
-        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
-      ]
-    },
-    {
       "id": "web-anthropic-pricing",
       "name": "Anthropic Claude Official API Pricing",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
       "enabled": true,
@@ -138,9 +127,64 @@
     {
       "id": "web-deepseek-pricing",
       "name": "DeepSeek Official API Pricing",
-      "category": "Pricing & Promo Watch",
+      "category": "AI Pricing & Limits",
       "origin": "first-party",
       "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-groq-rate-limits",
+      "name": "Groq Official Free Tier & Rate Limits",
+      "category": "AI Pricing & Limits",
+      "origin": "first-party",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-groq-pricing",
+      "name": "Groq Official Pricing",
+      "category": "AI Pricing & Limits",
+      "origin": "first-party",
+      "url": "https://groq.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-mistral-pricing",
+      "name": "Mistral AI Official Pricing",
+      "category": "AI Pricing & Limits",
+      "origin": "first-party",
+      "url": "https://mistral.ai/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-xai-models",
+      "name": "xAI Grok Official Models & Pricing",
+      "category": "AI Pricing & Limits",
+      "origin": "first-party",
+      "url": "https://docs.x.ai/docs/models",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-opencode-go",
+      "name": "OpenCode Go Pricing & Free Models",
+      "category": "AI Pricing & Limits",
+      "origin": "first-party",
+      "url": "https://opencode.ai/docs/console/go/",
       "enabled": true,
       "ignore_patterns": [
         "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
@@ -158,11 +202,165 @@
       ]
     },
     {
-      "id": "web-opencode-go",
-      "name": "OpenCode Go Pricing & Free Models",
-      "category": "Pricing & Promo Watch",
+      "id": "web-cloudflare-r2-pricing",
+      "name": "Cloudflare R2 Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
       "origin": "first-party",
-      "url": "https://opencode.ai/docs/console/go/",
+      "url": "https://developers.cloudflare.com/r2/pricing/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-cloudflare-d1-pricing",
+      "name": "Cloudflare D1 Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-oracle-always-free",
+      "name": "Oracle Cloud Always Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://www.oracle.com/cloud/free/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-vercel-pricing",
+      "name": "Vercel Official Pricing & Hobby Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://vercel.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-netlify-pricing",
+      "name": "Netlify Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://www.netlify.com/pricing/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-render-pricing",
+      "name": "Render Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://render.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-fly-pricing",
+      "name": "Fly.io Official Pricing",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://fly.io/docs/about/pricing/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-supabase-pricing",
+      "name": "Supabase Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://supabase.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-neon-pricing",
+      "name": "Neon Postgres Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://neon.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-turso-pricing",
+      "name": "Turso SQLite Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://turso.tech/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-upstash-pricing",
+      "name": "Upstash Redis Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://upstash.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-resend-pricing",
+      "name": "Resend Email Official Pricing & Free Tier",
+      "category": "Cloud & Dev Free Tiers",
+      "origin": "first-party",
+      "url": "https://resend.com/pricing",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-openai-codex-oss",
+      "name": "OpenAI Codex for Open Source Program",
+      "category": "OSS Maintainer Perks",
+      "origin": "first-party",
+      "url": "https://developers.openai.com/community/codex-for-oss",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-jetbrains-oss",
+      "name": "JetBrains Open Source License Program",
+      "category": "OSS Maintainer Perks",
+      "origin": "first-party",
+      "url": "https://www.jetbrains.com/community/opensource/",
+      "enabled": true,
+      "ignore_patterns": [
+        "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
+      ]
+    },
+    {
+      "id": "web-github-pricing",
+      "name": "GitHub Official Plans & Free Tier",
+      "category": "OSS Maintainer Perks",
+      "origin": "first-party",
+      "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
       "enabled": true,
       "ignore_patterns": [
         "\\b\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[^\\s]*\\b"
@@ -230,86 +428,8 @@
         "model"
       ],
       "exclude_keywords": []
-    },
-    {
-      "id": "rss-appstore-us",
-      "name": "App Store Discounts (US)",
-      "category": "App Store Discounts",
-      "origin": "community",
-      "url": "https://raw.githubusercontent.com/appstore-discounts/appstore-discounts/main/rss/us.xml",
-      "enabled": true,
-      "max_entries": 15,
-      "include_keywords": [],
-      "exclude_keywords": [
-        "Welcome to subscribe",
-        "Statistical Data Report"
-      ]
-    },
-    {
-      "id": "rss-appstore-cn",
-      "name": "App Store Discounts (CN)",
-      "category": "App Store Discounts",
-      "origin": "community",
-      "url": "https://raw.githubusercontent.com/appstore-discounts/appstore-discounts/main/rss/cn.xml",
-      "enabled": true,
-      "max_entries": 15,
-      "include_keywords": [],
-      "exclude_keywords": [
-        "欢迎订阅",
-        "统计数据报告"
-      ]
     }
   ],
-  "github_repos": [
-    {
-      "id": "gh-awesome-free-llm-apis",
-      "name": "Awesome Free LLM APIs",
-      "category": "Free AI APIs",
-      "origin": "community",
-      "repo": "mnfst/awesome-free-llm-apis",
-      "branch": "main",
-      "enabled": true,
-      "max_commits": 3
-    },
-    {
-      "id": "gh-free-llm-api-hub",
-      "name": "Free LLM API Hub",
-      "category": "Free AI APIs",
-      "origin": "community",
-      "repo": "pacocartones/free-llm-api-hub",
-      "branch": "main",
-      "enabled": true,
-      "max_commits": 3
-    },
-    {
-      "id": "gh-free-llm-cn",
-      "name": "Free LLM API Provider (Global & CN)",
-      "category": "Free AI APIs",
-      "origin": "community",
-      "repo": "CYBIRD-D/FREE-LLM-API-Provider",
-      "branch": "main",
-      "enabled": true,
-      "max_commits": 3
-    },
-    {
-      "id": "gh-free-for-dev",
-      "name": "Free For Dev",
-      "category": "Cloud & Dev Free Tiers",
-      "origin": "community",
-      "repo": "ripienaar/free-for-dev",
-      "branch": "master",
-      "enabled": true,
-      "max_commits": 3
-    },
-    {
-      "id": "gh-always-free-cloud",
-      "name": "Best Always-Free Cloud Platforms",
-      "category": "Cloud & Dev Free Tiers",
-      "origin": "community",
-      "repo": "hashirahmad/Best-always-free-tier-cloud-platforms",
-      "branch": "main",
-      "enabled": true,
-      "max_commits": 3
-    }
-  ]
+  "telegram_channels": [],
+  "github_repos": []
 }

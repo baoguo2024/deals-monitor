@@ -2,7 +2,7 @@
 
 # Deals Monitor
 
-**Zero-dependency open-source radar for free LLM APIs, cloud free tiers, App Store discounts & pricing page changes.**
+**100% first-party, zero-dependency open-source radar for live `$0` LLM APIs, cloud free tiers, App Store prices & official pricing diffs.**
 
 [![CI](https://github.com/baoguo2024/deals-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/baoguo2024/deals-monitor/actions/workflows/ci.yml)
 [![Monitor](https://github.com/baoguo2024/deals-monitor/actions/workflows/monitor.yml/badge.svg)](https://github.com/baoguo2024/deals-monitor/actions/workflows/monitor.yml)
@@ -10,6 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
 
 **[Live Dashboard](https://baoguo2024.github.io/deals-monitor/)** ·
+**[Free Models JSON](https://baoguo2024.github.io/deals-monitor/data/free_models.json)** ·
 **[RSS Feed](https://baoguo2024.github.io/deals-monitor/feed.xml)** ·
 **[JSON API](https://baoguo2024.github.io/deals-monitor/data/latest_deals.json)** ·
 **[简体中文文档](./README_zh-CN.md)**
@@ -24,13 +25,13 @@ Developers and indie builders constantly track free LLM API tiers, cloud free qu
 
 **Deals Monitor** runs completely serverless on **GitHub Actions** using only the **Python standard library** (`0` third-party dependencies):
 
-- **6 Built-in Monitoring Engines (17 First-Party Sources + 7 Community Lists)**
-  - **First-Party Free Model APIs**: Directly queries **OpenRouter** (`/api/v1/models`) and **OpenCode Go** (`/inference/go/v1/models`) official APIs for newly added `$0` free models.
-  - **First-Party Apple iTunes Lookup API**: Directly polls Apple's official pricing API across US / CN regions and alerts immediately on price drops or freebies.
-  - **Official Pricing & Changelog Diff Watcher**: Monitors official pricing/docs pages of Google Gemini, OpenAI Codex, OpenAI OSS Fund, Anthropic Claude, DeepSeek, Cloudflare Workers, and OpenCode Go.
-  - **Official & Community RSS / Atom Feeds**: Tracks OpenAI News, GitHub Changelog, Hugging Face Blog, and App Store discounts with keyword filters.
-  - **GitHub Intelligence Repos**: Tracks new commits and newly added URLs in active free-resource repos (auto-filters `dependabot` / `renovate` noise).
-  - **Static Live Dashboard + RSS + JSON API**: Publishes a searchable dark/light dashboard (with `First-Party` badges), `feed.xml`, and `latest_deals.json` to `gh-pages` — keeping `main` 100% clean.
+- **100% Official First-Party Coverage (35 Verified Live Sources — Zero Second-Hand Lists)**
+  - **Live `$0` Free LLM Model APIs (2)**: Direct official APIs from **OpenRouter** and **OpenCode Go** with an instant 1-click **Copy Model ID** grid on the Live Dashboard (`data/free_models.json`).
+  - **Official AI, Cloud, DB & OSS-Perk Pricing Diffs (28)**: Google Gemini / AI Ultra / AI Studio, OpenAI Codex & OSS Fund, Anthropic Claude, DeepSeek, Groq, Mistral, xAI, OpenCode Go, Cloudflare Workers / R2 / D1, Oracle Cloud Always Free, Vercel, Netlify, Render, Fly.io, Supabase, Neon, Turso, Upstash, Resend, JetBrains OSS, and GitHub.
+  - **Official First-Party RSS Feeds (3)**: OpenAI Official News, GitHub Changelog, Hugging Face Blog (with keyword noise filtering).
+  - **Apple Official iTunes Lookup API (2)**: Direct US & CN App Store price tracking with instant price-drop / freebie alerts.
+  - **Optional Private Social Feeds (`PRIVATE_RSS_FEEDS_JSON`) + Public Telegram Channels**: Monitor official X/Twitter accounts via your own self-hosted RSSHub (`docker/rsshub/docker-compose.yml`) without leaking private URLs or alerts onto public `gh-pages`.
+  - **Live Dashboard + Health Telemetry**: Auto-publishes `index.html`, `feed.xml`, `data/free_models.json`, `data/latest_deals.json`, and `data/health.json` to `gh-pages` — keeping `main` 100% pure source code.
 - **7 Notification Channels Out of the Box**
   - Global: **Telegram**, **Discord**, **ntfy**, **Generic JSON Webhook** (for n8n / Make / custom bots)
   - China: **DingTalk (钉钉)**, **Feishu (飞书)**, **WeCom (企业微信)**
@@ -126,9 +127,9 @@ deals-monitor --help
 ## Roadmap
 
 - [x] `v0.1.0`: Zero-dependency core engine, `gh-pages` branch separation, static Live Dashboard, RSS/JSON outputs, 7 notification channels, CI workflow
-- [x] `v0.2.0`: First-party OpenRouter & OpenCode Go free-model API watchers, direct Apple iTunes Lookup price tracker, 17 official pricing/changelog/RSS sources, `First-Party` dashboard badges
-- [ ] `v0.3.0`: Telegram public channel & Reddit/Hacker News native fetchers + optional AI noise-reduction & deal summarizer (OpenAI-compatible APIs) + Docker image (GHCR)
-- [ ] `v0.4.0`: PyPI package release + MCP server mode for coding agents (OpenCode / Claude Code / Codex)
+- [x] `v0.2.0`: First-party OpenRouter & OpenCode Go free-model API watchers, direct Apple iTunes Lookup price tracker, official pricing/changelog/RSS sources
+- [x] `v0.3.0`: 100% official first-party default config (35 live sources), Live `$0` Free Models Quick-Copy dashboard section, source health telemetry (`health.json`), private social RSS secret (`PRIVATE_RSS_FEEDS_JSON`) + RSSHub Docker guide, public Telegram channel fetcher
+- [ ] `v0.4.0`: Optional AI noise-reduction & deal summarizer (OpenAI-compatible APIs) + PyPI CLI package + MCP server mode for coding agents (OpenCode / Claude Code / Codex)
 
 ---
 
