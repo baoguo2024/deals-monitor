@@ -168,7 +168,7 @@
     "context": "1048K",
     "url": "https://opencode.ai/docs/console/go/",
     "summary": "Stealth model, free for a limited time",
-    "published_at": "2026-12-24T13:39:55Z"
+    "published_at": "2026-12-24T19:53:45Z"
   },
   {
     "provider": "OpenCode Go",
@@ -177,6 +177,6 @@
     "context": "1048K",
     "url": "https://opencode.ai/docs/console/go/",
     "summary": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
-    "published_at": "2026-12-24T13:39:55Z"
+    "published_at": "2026-12-24T19:53:45Z"
   }
 ]

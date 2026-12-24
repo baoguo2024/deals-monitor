@@ -1,5 +1,38 @@
 [
   {
+    "id": "rss-github-changelog:fcd30b53b6d5085b",
+    "source_id": "rss-github-changelog",
+    "source_name": "GitHub Official Changelog",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation",
+    "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
+  },
+  {
+    "id": "web-vercel-pricing:011cfe934e8e459d",
+    "source_id": "web-vercel-pricing",
+    "source_name": "Vercel Official Pricing & Hobby Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Vercel Official Pricing & Hobby Tier",
+    "url": "https://vercel.com/pricing",
+    "summary": "新增: Use featured open models on Token Pass for $5/team/month. Double your allowance and remove the 5-hou ; Get Token PassLearn more ; Includes a 5-hour usage limit | 移除: Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont",
+    "published_at": "2026-12-24T19:53:49Z"
+  },
+  {
+    "id": "web-render-pricing:ebbe990e7192b39a",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
+    "published_at": "2026-12-24T19:53:49Z"
+  },
+  {
     "id": "web-upstash-pricing:8f5f968abf4aaece",
     "source_id": "web-upstash-pricing",
     "source_name": "Upstash Redis Official Pricing & Free Tier",

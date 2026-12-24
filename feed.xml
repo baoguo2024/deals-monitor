@@ -4,7 +4,31 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 13:40:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:53:50 +0000</lastBuildDate>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
+      <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
+      <guid isPermaLink="false">rss-github-changelog:fcd30b53b6d5085b</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
+      <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Vercel Official Pricing &amp; Hobby Tier</title>
+      <link>https://vercel.com/pricing</link>
+      <guid isPermaLink="false">web-vercel-pricing:011cfe934e8e459d</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Vercel Official Pricing &amp; Hobby Tier: 新增: Use featured open models on Token Pass for $5/team/month. Double your allowance and remove the 5-hou ; Get Token PassLearn more ; Includes a 5-hour usage limit | 移除: Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont</description>
+      <pubDate>2026-12-24T19:53:49Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
+      <link>https://render.com/pricing</link>
+      <guid isPermaLink="false">web-render-pricing:ebbe990e7192b39a</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Render Official Pricing &amp; Free Tier: 新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; </description>
+      <pubDate>2026-12-24T19:53:49Z</pubDate>
+    </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Upstash Redis Official Pricing &amp; Free Tier</title>
       <link>https://upstash.com/pricing</link>
