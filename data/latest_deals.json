@@ -1,5 +1,16 @@
 [
   {
+    "id": "web-render-pricing:16ab0e7e3c09de95",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
+    "published_at": "2026-12-24T05:51:03Z"
+  },
+  {
     "id": "api-opencode-go-free:opencode-go/iceman-contributor-free",
     "source_id": "api-opencode-go-free",
     "source_name": "OpenCode Go Official Models API",
