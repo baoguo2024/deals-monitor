@@ -1,5 +1,38 @@
 [
   {
+    "id": "web-upstash-pricing:8f5f968abf4aaece",
+    "source_id": "web-upstash-pricing",
+    "source_name": "Upstash Redis Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Upstash Redis Official Pricing & Free Tier",
+    "url": "https://upstash.com/pricing",
+    "summary": "新增: 20,000 ; Higher plans have higher ops/sec and other limits. There is no performance difference between plans  ; 15,000 | 移除: 10,000 ; Ops/sec limits are the same in the initial plans, while higher plans increase throughput and other l ; 16,000",
+    "published_at": "2026-12-24T13:40:03Z"
+  },
+  {
+    "id": "web-supabase-pricing:4c9057fe86b14d7f",
+    "source_id": "web-supabase-pricing",
+    "source_name": "Supabase Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Supabase Official Pricing & Free Tier",
+    "url": "https://supabase.com/pricing",
+    "summary": "新增: 116.2K | 移除: 116.3K",
+    "published_at": "2026-12-24T13:40:02Z"
+  },
+  {
+    "id": "web-opencode-go:8b157ce39e69531b",
+    "source_id": "web-opencode-go",
+    "source_name": "OpenCode Go Pricing & Free Models",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: OpenCode Go Pricing & Free Models",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "页面内容发生更新",
+    "published_at": "2026-12-24T13:40:01Z"
+  },
+  {
     "id": "web-render-pricing:16ab0e7e3c09de95",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
