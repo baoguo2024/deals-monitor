@@ -1,0 +1,182 @@
+[
+  {
+    "provider": "OpenRouter",
+    "model_id": "prime-intellect/intellect-4:free",
+    "name": "Prime Intellect: INTELLECT-4 (free)",
+    "context": "1048K",
+    "url": "https://openrouter.ai/prime-intellect/intellect-4",
+    "summary": "Model ID: prime-intellect/intellect-4:free · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-19T02:07:52Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "google/lyria-4",
+    "name": "Google: Lyria 4",
+    "context": "1048K",
+    "url": "https://openrouter.ai/google/lyria-4",
+    "summary": "Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-15T23:07:58Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "~recursive/flint-latest:free",
+    "name": "Recursive: Flint Latest (free)",
+    "context": "262K",
+    "url": "https://openrouter.ai/~recursive/flint-latest",
+    "summary": "Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-02T23:07:27Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "recursive/flint-v1.1:free",
+    "name": "Recursive: Flint 1.1 (free)",
+    "context": "262K",
+    "url": "https://openrouter.ai/recursive/flint-v1.1",
+    "summary": "Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-02T21:54:25Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "scaledown/toolcall:free",
+    "name": "ScaleDown: Toolcall (free)",
+    "context": "1000K",
+    "url": "https://openrouter.ai/scaledown/toolcall",
+    "summary": "Model ID: scaledown/toolcall:free · 1000K context · Prompt $0 / Completion $0",
+    "published_at": "2026-12-01T14:04:25Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "liquid/lfm-3-1.7b:free",
+    "name": "LiquidAI: LFM3-1.7B (free)",
+    "context": "262K",
+    "url": "https://openrouter.ai/liquid/lfm-3-1.7b",
+    "summary": "Model ID: liquid/lfm-3-1.7b:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-11-06T23:57:57Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "particle-ai/particle-1:free",
+    "name": "Particle AI: Particle-1 (free)",
+    "context": "1048K",
+    "url": "https://openrouter.ai/particle-ai/particle-1",
+    "summary": "Model ID: particle-ai/particle-1:free · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-10-28T17:18:13Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "nvidia/nemotron-3.5-super-vl:free",
+    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+    "context": "1000K",
+    "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+    "summary": "Model ID: nvidia/nemotron-3.5-super-vl:free · 1000K context · Prompt $0 / Completion $0",
+    "published_at": "2026-10-15T15:04:22Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "context": "1048K",
+    "url": "https://openrouter.ai/~z-ai/glm-latest",
+    "summary": "Model ID: ~z-ai/glm-latest:free · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-08-19T14:50:53Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "context": "1048K",
+    "url": "https://openrouter.ai/z-ai/glm-5.3",
+    "summary": "Model ID: z-ai/glm-5.3:free · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-08-18T20:57:35Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "nvidia/nemotron-3.5-lightning:free",
+    "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+    "context": "1000K",
+    "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+    "summary": "Model ID: nvidia/nemotron-3.5-lightning:free · 1000K context · Prompt $0 / Completion $0",
+    "published_at": "2026-08-11T12:52:31Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "name": "NVIDIA: Nemotron 3 Ultra (free)",
+    "context": "1000K",
+    "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+    "summary": "Model ID: nvidia/nemotron-3-ultra-550b-a55b:free · 1000K context · Prompt $0 / Completion $0",
+    "published_at": "2026-06-04T05:33:28Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+    "context": "256K",
+    "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "summary": "Model ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free · 256K context · Prompt $0 / Completion $0",
+    "published_at": "2026-04-28T16:18:15Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "google/gemma-4-26b-a4b-it:free",
+    "name": "Google: Gemma 4 26B A4B  (free)",
+    "context": "262K",
+    "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+    "summary": "Model ID: google/gemma-4-26b-a4b-it:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-04-03T14:53:09Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "google/gemma-4-31b-it:free",
+    "name": "Google: Gemma 4 31B (free)",
+    "context": "262K",
+    "url": "https://openrouter.ai/google/gemma-4-31b-it",
+    "summary": "Model ID: google/gemma-4-31b-it:free · 262K context · Prompt $0 / Completion $0",
+    "published_at": "2026-04-02T16:48:06Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "google/lyria-3-pro-preview",
+    "name": "Google: Lyria 3 Pro Preview",
+    "context": "1048K",
+    "url": "https://openrouter.ai/google/lyria-3-pro-preview",
+    "summary": "Model ID: google/lyria-3-pro-preview · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-03-30T21:48:06Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "google/lyria-3-clip-preview",
+    "name": "Google: Lyria 3 Clip Preview",
+    "context": "1048K",
+    "url": "https://openrouter.ai/google/lyria-3-clip-preview",
+    "summary": "Model ID: google/lyria-3-clip-preview · 1048K context · Prompt $0 / Completion $0",
+    "published_at": "2026-03-30T21:47:35Z"
+  },
+  {
+    "provider": "OpenRouter",
+    "model_id": "openrouter/free",
+    "name": "Free Models Router",
+    "context": "200K",
+    "url": "https://openrouter.ai/openrouter/free",
+    "summary": "Model ID: openrouter/free · 200K context · Prompt $0 / Completion $0",
+    "published_at": "2026-02-01T03:43:47Z"
+  },
+  {
+    "provider": "OpenCode Go",
+    "model_id": "opencode-go/iceman-contributor-free",
+    "name": "Iceman Contributor Free",
+    "context": "1048K",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "Stealth model, free for a limited time",
+    "published_at": "2026-12-24T01:12:20Z"
+  },
+  {
+    "provider": "OpenCode Go",
+    "model_id": "opencode-go/beam-contributor",
+    "name": "Beam Contributor",
+    "context": "1048K",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
+    "published_at": "2026-12-24T01:12:20Z"
+  }
+]

@@ -1,10 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>Deals Monitor — Free AI APIs, Cloud Free Tiers &amp; Deals Radar</title>
+    <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
-    <description>Open-source radar tracking free LLM API tiers, cloud free tiers, App Store discounts, and pricing page diffs.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 23:50:07 +0000</lastBuildDate>
+    <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
+    <lastBuildDate>Thu, 24 Dec 2026 01:12:29 +0000</lastBuildDate>
+    <item>
+      <title>[Free AI APIs] Free Model: Iceman Contributor Free</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">api-opencode-go-free:opencode-go/iceman-contributor-free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenCode Go Official Models API: Stealth model, free for a limited time</description>
+      <pubDate>2026-12-24T01:12:20Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Beam Contributor</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">api-opencode-go-free:opencode-go/beam-contributor</guid>
+      <category>Free AI APIs</category>
+      <description>OpenCode Go Official Models API: Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows</description>
+      <pubDate>2026-12-24T01:12:20Z</pubDate>
+    </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Cloudflare Workers Official Pricing &amp; Free Tier</title>
       <link>https://developers.cloudflare.com/workers/platform/pricing/</link>
@@ -20,166 +36,6 @@
       <category>Pricing &amp; Promo Watch</category>
       <description>OpenCode Go Pricing &amp; Free Models: 新增: []Gateways ; See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi, and Raycast, or ; Gateways to route Go through LiteLLM, Bifrost, Portkey, or Kong AI Gateway. | 移除: See Harnesses to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi,</description>
       <pubDate>2026-12-23T23:50:07Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Merge pull request #1542 from pacocartones/fix/page-reader-followups</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:bc8d1c1f4b32f8cf8e2a87017acd4d2770b72872</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`bc8d1c1`) | 新增链接: https://docs.example.com/endless, https://a.example/x, https://a.example/x_(y</description>
-      <pubDate>2026-12-23T20:59:13Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Merge pull request #1544 from pacocartones/docs/tldr-phone-example</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/4f3c63c68d088e0debef7629ccd8fc434a7bf27b</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:4f3c63c68d088e0debef7629ccd8fc434a7bf27b</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`4f3c63c`) | 新增链接: https://freellmapihub.com/p/ovhcloud-ai-endpoints</description>
-      <pubDate>2026-12-23T20:53:28Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] chore(generated): regenerate derived files for 3e25cb3</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/b413a4087452a47e5e1acb4ec21fff7fac394c11</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:b413a4087452a47e5e1acb4ec21fff7fac394c11</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`b413a40`) | 新增链接: https://console.upstage.ai/docs/getting-started, https://console.upstage.ai/docs/guides/rate-limits, https://console.upstage.ai/docs/resources/faq.md</description>
-      <pubDate>2026-12-23T20:52:18Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Keeps: Cost Per Use Tracker</title>
-      <link>https://appstore-discounts.eyelly.me/us/6811795155?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:fcd9e8a93949b8c1</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Keeps Pro: $39.99 → $29.99</description>
-      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Dino Rush</title>
-      <link>https://appstore-discounts.eyelly.me/us/396101698?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:789678ddaef0058d</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $1.99 → Free</description>
-      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Baby Sensory Signbook</title>
-      <link>https://appstore-discounts.eyelly.me/cn/1241383990?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:2af565345bd2dcab</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥28.00 → 免费</description>
-      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] 蜡烛人</title>
-      <link>https://appstore-discounts.eyelly.me/cn/1344655035?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:c917ad746f2dee51</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 蜡烛人完整版: ¥30.00 → ¥18.00</description>
-      <pubDate>2026-12-23T18:42:28.812Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] chore(generated): regenerate derived files for 375328c</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/0f4397935c7488cbea75fbea40e6df492e92a08e</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:0f4397935c7488cbea75fbea40e6df492e92a08e</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`0f43979`) | 新增链接: https://freellmapihub.com/collections/anonymous-access, https://gen.pollinations.ai/docs, https://pollinations.ai/terms</description>
-      <pubDate>2026-12-23T17:16:11Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Merge pull request #1533 from pacocartones/data/pollinations-anonymous</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/375328c7f22eacf12584610d4d90365a609a0a4d</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:375328c7f22eacf12584610d4d90365a609a0a4d</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`375328c`) | 新增链接: https://gen.pollinations.ai/llms-full.txt</description>
-      <pubDate>2026-12-23T17:14:02Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] docs: add the changelog fragment for Pollinations</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:4e1bbbaf809c3b25552889ecb8eb94f9c7cf068f</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`4e1bbba`)</description>
-      <pubDate>2026-12-23T17:12:06Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Door Kickers 2</title>
-      <link>https://appstore-discounts.eyelly.me/us/6817019580?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:6bed8b7039c49809</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $9.99 → $8.99</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Le Havre: The Inland Port</title>
-      <link>https://appstore-discounts.eyelly.me/us/1044671796?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:33b8d7fe897e97e9</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $3.99 → $0.79</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Terraforming Mars</title>
-      <link>https://appstore-discounts.eyelly.me/us/1353471030?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:9cd238fa7792602d</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $8.99 → $2.19</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Carcassonne – Tiles &amp; Tactics</title>
-      <link>https://appstore-discounts.eyelly.me/us/1199912736?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:12dc93facd42b7c2</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $4.99 → $1.09</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Lysoniq</title>
-      <link>https://appstore-discounts.eyelly.me/us/6746699177?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:2a6b223fdd774c17</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $15.99 → Free</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] LIFE by THIX</title>
-      <link>https://appstore-discounts.eyelly.me/us/1039733201?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:28f852cab6a4cf54</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $4.99 → Free</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] CHEMIST by THIX</title>
-      <link>https://appstore-discounts.eyelly.me/us/440666387?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:33ad764bf4a90271</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $8.99 → Free</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Lysoniq</title>
-      <link>https://appstore-discounts.eyelly.me/cn/6746699177?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:28c79cb94ac9c147</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥98.00 → 免费</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] 生命 - LIFE</title>
-      <link>https://appstore-discounts.eyelly.me/cn/1039733201?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:c46e08a36a51975c</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥38.00 → 免费</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] 化学家 - CHEMIST</title>
-      <link>https://appstore-discounts.eyelly.me/cn/440666387?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:f063d4541d8d4a01</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥58.00 → 免费</description>
-      <pubDate>2026-12-23T09:36:38.376Z</pubDate>
     </item>
     <item>
       <title>[Free AI APIs] Free Model: Iceman Contributor Free</title>
@@ -206,76 +62,12 @@
       <pubDate>2026-12-23T06:53:50Z</pubDate>
     </item>
     <item>
-      <title>[Free AI APIs] chore(generated): regenerate derived files for de1fdbb</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:2a2e3b0b8efc7f8035f52fd5b514eb08f6ada847</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`2a2e3b0`)</description>
-      <pubDate>2026-12-23T04:38:48Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Merge pull request #1515 from pacocartones/data/groq-limits</title>
-      <link>https://github.com/pacocartones/free-llm-api-hub/commit/de1fdbbba50995276d1c50646bb3dbe57d30d9fe</link>
-      <guid isPermaLink="false">gh-free-llm-api-hub:de1fdbbba50995276d1c50646bb3dbe57d30d9fe</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Hub: 仓库 `pacocartones/free-llm-api-hub` 更新 (`de1fdbb`)</description>
-      <pubDate>2026-12-23T04:36:30Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Bass Modes Symmetry School</title>
-      <link>https://appstore-discounts.eyelly.me/us/441142802?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:a042d567d47d4282</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Price: $16.99 → $9.99</description>
-      <pubDate>2026-12-23T01:03:04.146Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Bass Modes Symmetry School</title>
-      <link>https://appstore-discounts.eyelly.me/cn/441142802?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:85da93d36507571c</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥118.00 → ¥68.00</description>
-      <pubDate>2026-12-23T01:03:04.146Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Earlet - All-Day Watch Agent</title>
-      <link>https://appstore-discounts.eyelly.me/us/6822574853?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:d3fb01aea6d1c22c</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Take My Money · Monthly: $149.99 → $14.99</description>
-      <pubDate>2026-12-22T20:41:25.622Z</pubDate>
-    </item>
-    <item>
       <title>[Official AI Releases] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
       <guid isPermaLink="false">rss-openai-news:485b3725f878d0a2</guid>
       <category>Official AI Releases</category>
       <description>OpenAI Official News: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
       <pubDate>2026-12-22T19:00:00Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Earlet - All-Day Watch Agent</title>
-      <link>https://appstore-discounts.eyelly.me/us/6822574853?lang=en</link>
-      <guid isPermaLink="false">rss-appstore-us:8ac2ed9518a34079</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (US): Take My Money · Once: $14.99 → $0.99</description>
-      <pubDate>2026-12-22T13:32:40.003Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Merge pull request #336 from mnfst/skill/privacy-inpherio</title>
-      <link>https://github.com/mnfst/awesome-free-llm-apis/commit/6e244868c39cc2b2bad6006959caa4f32472a2fc</link>
-      <guid isPermaLink="false">gh-awesome-free-llm-apis:6e244868c39cc2b2bad6006959caa4f32472a2fc</guid>
-      <category>Free AI APIs</category>
-      <description>Awesome Free LLM APIs: 仓库 `mnfst/awesome-free-llm-apis` 更新 (`6e24486`)</description>
-      <pubDate>2026-12-22T13:07:43Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Name Inpherio in the skill's privacy guidance</title>
-      <link>https://github.com/mnfst/awesome-free-llm-apis/commit/382204af21c6905eee392dddb53688a899f1d98b</link>
-      <guid isPermaLink="false">gh-awesome-free-llm-apis:382204af21c6905eee392dddb53688a899f1d98b</guid>
-      <category>Free AI APIs</category>
-      <description>Awesome Free LLM APIs: 仓库 `mnfst/awesome-free-llm-apis` 更新 (`382204a`)</description>
-      <pubDate>2026-12-22T13:02:07Z</pubDate>
     </item>
     <item>
       <title>[Official AI Releases] An update on OpenAI’s approach to safety cases</title>
@@ -286,36 +78,12 @@
       <pubDate>2026-12-22T12:00:00Z</pubDate>
     </item>
     <item>
-      <title>[Cloud &amp; Dev Free Tiers] enough with the form hosts</title>
-      <link>https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751</link>
-      <guid isPermaLink="false">gh-free-for-dev:a8a18b8270d4e321854dc3aeeb57914ac733d751</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Free For Dev: 仓库 `ripienaar/free-for-dev` 更新 (`a8a18b8`)</description>
-      <pubDate>2026-12-22T09:26:37Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] 足迹-时光轨迹·每日轨迹·记录一生轨迹·GPS</title>
-      <link>https://appstore-discounts.eyelly.me/cn/6752662508?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:85b8d83c088543db</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): 价格: ¥8.00 → ¥1.00</description>
-      <pubDate>2026-12-22T05:41:49.915Z</pubDate>
-    </item>
-    <item>
       <title>[Cloud &amp; Dev Free Tiers] Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
       <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
       <guid isPermaLink="false">rss-github-changelog:12900a1e3ba9b8f1</guid>
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitH</description>
       <pubDate>2026-12-21T22:00:36Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Merge pull request #5404 from ShashankS1011/fix/update-google-ai-studio-free-tier</title>
-      <link>https://github.com/ripienaar/free-for-dev/commit/ed92e61c895c7eb2cfd199c22829440f83aa4e04</link>
-      <guid isPermaLink="false">gh-free-for-dev:ed92e61c895c7eb2cfd199c22829440f83aa4e04</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Free For Dev: 仓库 `ripienaar/free-for-dev` 更新 (`ed92e61`)</description>
-      <pubDate>2026-12-21T20:07:27Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] GPT-Ada is now in private preview for GitHub Copilot</title>
@@ -332,30 +100,6 @@
       <category>Official AI Releases</category>
       <description>OpenAI Official News: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
       <pubDate>2026-12-21T14:00:00Z</pubDate>
-    </item>
-    <item>
-      <title>[App Store Discounts] Moment Pro Camera II</title>
-      <link>https://appstore-discounts.eyelly.me/cn/6748837351?lang=zh-CN</link>
-      <guid isPermaLink="false">rss-appstore-cn:b7b3c8443340434f</guid>
-      <category>App Store Discounts</category>
-      <description>App Store Discounts (CN): Lifetime: ¥168.00 → ¥148.00</description>
-      <pubDate>2026-12-20T16:52:53.097Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Adopt MITNC-1.0 for original work and add README license badges</title>
-      <link>https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2</link>
-      <guid isPermaLink="false">gh-free-llm-cn:dbf7c9c8288cc1b2a3abb61e2d8297f6aabe9fc2</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Provider (Global &amp; CN): 仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`dbf7c9c`)</description>
-      <pubDate>2026-12-20T06:11:27Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] List Gemini Helium free access and sync Helium and Glimmer 1.5 prices</title>
-      <link>https://github.com/CYBIRD-D/FREE-LLM-API-Provider/commit/75654b2c09417544b49a46cd0f192e31b8762528</link>
-      <guid isPermaLink="false">gh-free-llm-cn:75654b2c09417544b49a46cd0f192e31b8762528</guid>
-      <category>Free AI APIs</category>
-      <description>Free LLM API Provider (Global &amp; CN): 仓库 `CYBIRD-D/FREE-LLM-API-Provider` 更新 (`75654b2`)</description>
-      <pubDate>2026-12-19T13:00:45Z</pubDate>
     </item>
     <item>
       <title>[Free AI APIs] Free Model: Prime Intellect: INTELLECT-4 (free)</title>
@@ -404,6 +148,22 @@
       <category>Free AI APIs</category>
       <description>OpenRouter Official Models API (Free Tier): Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0</description>
       <pubDate>2026-12-15T23:07:58Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Recursive: Flint Latest (free)</title>
+      <link>https://openrouter.ai/~recursive/flint-latest</link>
+      <guid isPermaLink="false">api-openrouter-free:~recursive/flint-latest:free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-02T23:07:27Z</pubDate>
+    </item>
+    <item>
+      <title>[Free AI APIs] Free Model: Recursive: Flint 1.1 (free)</title>
+      <link>https://openrouter.ai/recursive/flint-v1.1</link>
+      <guid isPermaLink="false">api-openrouter-free:recursive/flint-v1.1:free</guid>
+      <category>Free AI APIs</category>
+      <description>OpenRouter Official Models API (Free Tier): Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0</description>
+      <pubDate>2026-12-02T21:54:25Z</pubDate>
     </item>
   </channel>
 </rss>
