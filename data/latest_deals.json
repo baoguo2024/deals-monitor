@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-render-pricing:16ab0e7e3c09de95",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
+    "published_at": "2026-12-25T13:31:06Z"
+  },
+  {
+    "id": "web-deepseek-pricing:a45fb2d831b10600",
+    "source_id": "web-deepseek-pricing",
+    "source_name": "DeepSeek Official API Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: DeepSeek Official API Pricing",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "summary": "新增: The Search API now supports image search: text-to-image and image-to-image search. Click to view the ; Search API (text and image search) ; For the billing rules, see Web Search and Web Fetch. | 移除: DeepSeek V4.1 Flash has been updated to version V4.1-Flas",
+    "published_at": "2026-12-25T13:31:04Z"
+  },
+  {
     "id": "web-supabase-pricing:1647fb653515e9d0",
     "source_id": "web-supabase-pricing",
     "source_name": "Supabase Official Pricing & Free Tier",
@@ -75,17 +97,6 @@
     "url": "https://opencode.ai/docs/console/go/",
     "summary": "页面内容发生更新",
     "published_at": "2026-12-24T13:40:01Z"
-  },
-  {
-    "id": "web-render-pricing:16ab0e7e3c09de95",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
-    "published_at": "2026-12-24T05:51:03Z"
   },
   {
     "id": "api-opencode-go-free:opencode-go/iceman-contributor-free",
