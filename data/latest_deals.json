@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-render-pricing:ebbe990e7192b39a",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
+    "published_at": "2026-12-26T20:23:41Z"
+  },
+  {
+    "id": "web-anthropic-pricing:3646e84a59d87a97",
+    "source_id": "web-anthropic-pricing",
+    "source_name": "Anthropic Claude Official API Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: Anthropic Claude Official API Pricing",
+    "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+    "summary": "页面内容发生更新",
+    "published_at": "2026-12-26T20:23:38Z"
+  },
+  {
     "id": "web-render-pricing:16ab0e7e3c09de95",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
@@ -31,17 +53,6 @@
     "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
     "summary": "页面内容发生更新",
     "published_at": "2026-12-26T16:36:48Z"
-  },
-  {
-    "id": "web-render-pricing:ebbe990e7192b39a",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
-    "published_at": "2026-12-26T10:31:59Z"
   },
   {
     "id": "web-cloudflare-workers-pricing:70f5f3b59a60d546",
