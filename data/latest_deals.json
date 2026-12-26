@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-render-pricing:16ab0e7e3c09de95",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
+    "published_at": "2026-12-26T16:37:03Z"
+  },
+  {
+    "id": "web-anthropic-pricing:9e7d9391fd8ff730",
+    "source_id": "web-anthropic-pricing",
+    "source_name": "Anthropic Claude Official API Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: Anthropic Claude Official API Pricing",
+    "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+    "summary": "页面内容发生更新",
+    "published_at": "2026-12-26T16:36:48Z"
+  },
+  {
     "id": "web-render-pricing:ebbe990e7192b39a",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
@@ -31,17 +53,6 @@
     "url": "https://developers.cloudflare.com/workers/platform/pricing/",
     "summary": "新增: On Workers Paid, SQLite rows read, rows written, and stored data are billed after included usage. Wo ; For example, an index with 10,000 vectors of 768 dimensions each and 30,000 queries in a month uses  | 移除: Storage billing for SQLite-backed Durable Obje",
     "published_at": "2026-12-25T19:26:41Z"
-  },
-  {
-    "id": "web-render-pricing:16ab0e7e3c09de95",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
-    "published_at": "2026-12-25T13:31:06Z"
   },
   {
     "id": "web-deepseek-pricing:a45fb2d831b10600",
