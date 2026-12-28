@@ -11,6 +11,17 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-supabase-pricing:2895bb479137b8ff",
+    "source_id": "web-supabase-pricing",
+    "source_name": "Supabase Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Supabase Official Pricing & Free Tier",
+    "url": "https://supabase.com/pricing",
+    "summary": "新增: 116.5K | 移除: 116.3K",
+    "published_at": "2026-12-28T09:39:46Z"
+  },
+  {
     "id": "web-render-pricing:ebbe990e7192b39a",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
