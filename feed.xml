@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 09:39:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:43:59 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,22 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: Mistral AI Official Pricing</title>
+      <link>https://mistral.ai/pricing</link>
+      <guid isPermaLink="false">web-mistral-pricing:c77ddbe3d603eff4</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>Mistral AI Official Pricing: 新增: Products ; Vibe ; Studio | 移除: Vibe</description>
+      <pubDate>2026-12-28T20:43:56Z</pubDate>
+    </item>
+    <item>
+      <title>[Official AI Releases] Page updated: Google Gemini API Official Changelog</title>
+      <link>https://aistudio.google.com/docs/changelog.md</link>
+      <guid isPermaLink="false">web-gemini-api-changelog:40b56db66810c862</guid>
+      <category>Official AI Releases</category>
+      <description>Google Gemini API Official Changelog: 新增: ## December 22, 2026 {#12-22-2026} ; * **Agent templates, stateful managed agents, and `base_environment` ; deprecation (effective January 15, 2027)**: Released versioned | 移除: [Gemini Hydrogen](/docs/models/gemini-4-hydrogen) (`gemini-4-hydrogen`), ; brin</description>
+      <pubDate>2026-12-28T20:43:53Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Supabase Official Pricing &amp; Free Tier</title>

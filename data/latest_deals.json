@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-mistral-pricing:c77ddbe3d603eff4",
+    "source_id": "web-mistral-pricing",
+    "source_name": "Mistral AI Official Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: Mistral AI Official Pricing",
+    "url": "https://mistral.ai/pricing",
+    "summary": "新增: Products ; Vibe ; Studio | 移除: Vibe",
+    "published_at": "2026-12-28T20:43:56Z"
+  },
+  {
+    "id": "web-gemini-api-changelog:40b56db66810c862",
+    "source_id": "web-gemini-api-changelog",
+    "source_name": "Google Gemini API Official Changelog",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Page updated: Google Gemini API Official Changelog",
+    "url": "https://aistudio.google.com/docs/changelog.md",
+    "summary": "新增: ## December 22, 2026 {#12-22-2026} ; * **Agent templates, stateful managed agents, and `base_environment` ; deprecation (effective January 15, 2027)**: Released versioned | 移除: [Gemini Hydrogen](/docs/models/gemini-4-hydrogen) (`gemini-4-hydrogen`), ; brin",
+    "published_at": "2026-12-28T20:43:53Z"
+  },
+  {
     "id": "web-supabase-pricing:2895bb479137b8ff",
     "source_id": "web-supabase-pricing",
     "source_name": "Supabase Official Pricing & Free Tier",
