@@ -1735,8 +1735,8 @@
       ]
     },
     "web-openai-codex-oss": {
-      "hash": "df6e7febe0c15df28c0ae6ad52a970319aff7c72ace78ce348a0937382c4f0ff",
-      "checked_at": "2026-12-23T06:53:53Z",
+      "hash": "0e59d94e9a955a3910ecabd8dbe99a8b68b4fbbdf0fdab9693fcf6f4c865687e",
+      "checked_at": "2026-12-29T03:35:08Z",
       "lines": [
         "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending",
         ".md to the page URL.",
@@ -1864,7 +1864,6 @@
         "Frontend prompting",
         "Reasoning",
         "Reasoning models",
-        "Reasoning best practices",
         "Images",
         "Images and vision",
         "Image input cost calculator",
@@ -2137,7 +2136,8 @@
         "Home",
         "Partner Playbook Overview",
         "Commerce Partner Playbook",
-        "Submit product feeds"
+        "Submit product feeds",
+        "Help ensure cloud browser access"
       ]
     },
     "web-anthropic-pricing": {

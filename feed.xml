@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 20:43:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:35:08 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,14 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OSS Maintainer Perks] Page updated: OpenAI Codex for Open Source Program</title>
+      <link>https://developers.openai.com/community/codex-for-oss</link>
+      <guid isPermaLink="false">web-openai-codex-oss:0e59d94e9a955a39</guid>
+      <category>OSS Maintainer Perks</category>
+      <description>OpenAI Codex for Open Source Program: 新增: Help ensure cloud browser access | 移除: Reasoning best practices</description>
+      <pubDate>2026-12-29T03:35:08Z</pubDate>
     </item>
     <item>
       <title>[AI Pricing &amp; Limits] Page updated: Mistral AI Official Pricing</title>

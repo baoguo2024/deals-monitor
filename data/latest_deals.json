@@ -11,6 +11,17 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-openai-codex-oss:0e59d94e9a955a39",
+    "source_id": "web-openai-codex-oss",
+    "source_name": "OpenAI Codex for Open Source Program",
+    "category": "OSS Maintainer Perks",
+    "origin": "first-party",
+    "title": "Page updated: OpenAI Codex for Open Source Program",
+    "url": "https://developers.openai.com/community/codex-for-oss",
+    "summary": "新增: Help ensure cloud browser access | 移除: Reasoning best practices",
+    "published_at": "2026-12-29T03:35:08Z"
+  },
+  {
     "id": "web-mistral-pricing:c77ddbe3d603eff4",
     "source_id": "web-mistral-pricing",
     "source_name": "Mistral AI Official Pricing",
