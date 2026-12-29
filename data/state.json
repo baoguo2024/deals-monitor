@@ -1735,8 +1735,8 @@
       ]
     },
     "web-openai-codex-oss": {
-      "hash": "0e59d94e9a955a3910ecabd8dbe99a8b68b4fbbdf0fdab9693fcf6f4c865687e",
-      "checked_at": "2026-12-29T03:35:08Z",
+      "hash": "27188e2ee841c97e3487ff1876abb7acf4484c109b1699ab12c5219d73cd3d2c",
+      "checked_at": "2026-12-29T19:02:14Z",
       "lines": [
         "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending",
         ".md to the page URL.",
@@ -6063,8 +6063,8 @@
       ]
     },
     "web-supabase-pricing": {
-      "hash": "2895bb479137b8ff482b236374ac03edbc2b0758e745d186020f3a7d3cfd8fff",
-      "checked_at": "2026-12-28T09:39:46Z",
+      "hash": "22f6fae79ca8522fbf017acecf9b1bf9f8555345a2fa3260c1e0009017846b25",
+      "checked_at": "2026-12-29T19:02:13Z",
       "lines": [
         "Skip to content",
         "Product",
@@ -6073,7 +6073,7 @@
         "Pricing",
         "Docs",
         "Blog",
-        "116.5K",
+        "116.6K",
         "Sign inStart your project",
         "DashboardOpen menu",
         "Main menu",

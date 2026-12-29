@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 11:33:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:02:14 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,22 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OSS Maintainer Perks] Page updated: OpenAI Codex for Open Source Program</title>
+      <link>https://developers.openai.com/community/codex-for-oss</link>
+      <guid isPermaLink="false">web-openai-codex-oss:27188e2ee841c97e</guid>
+      <category>OSS Maintainer Perks</category>
+      <description>OpenAI Codex for Open Source Program: 页面内容发生更新</description>
+      <pubDate>2026-12-29T19:02:14Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Supabase Official Pricing &amp; Free Tier</title>
+      <link>https://supabase.com/pricing</link>
+      <guid isPermaLink="false">web-supabase-pricing:22f6fae79ca8522f</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Supabase Official Pricing &amp; Free Tier: 新增: 116.6K | 移除: 116.5K</description>
+      <pubDate>2026-12-29T19:02:13Z</pubDate>
     </item>
     <item>
       <title>[OSS Maintainer Perks] Page updated: OpenAI Codex for Open Source Program</title>

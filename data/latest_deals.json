@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-openai-codex-oss:27188e2ee841c97e",
+    "source_id": "web-openai-codex-oss",
+    "source_name": "OpenAI Codex for Open Source Program",
+    "category": "OSS Maintainer Perks",
+    "origin": "first-party",
+    "title": "Page updated: OpenAI Codex for Open Source Program",
+    "url": "https://developers.openai.com/community/codex-for-oss",
+    "summary": "页面内容发生更新",
+    "published_at": "2026-12-29T19:02:14Z"
+  },
+  {
+    "id": "web-supabase-pricing:22f6fae79ca8522f",
+    "source_id": "web-supabase-pricing",
+    "source_name": "Supabase Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Supabase Official Pricing & Free Tier",
+    "url": "https://supabase.com/pricing",
+    "summary": "新增: 116.6K | 移除: 116.5K",
+    "published_at": "2026-12-29T19:02:13Z"
+  },
+  {
     "id": "web-openai-codex-oss:0e59d94e9a955a39",
     "source_id": "web-openai-codex-oss",
     "source_name": "OpenAI Codex for Open Source Program",
