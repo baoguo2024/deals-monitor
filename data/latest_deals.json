@@ -11,6 +11,17 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-render-pricing:16ab0e7e3c09de95",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
+    "published_at": "2026-12-30T00:21:18Z"
+  },
+  {
     "id": "web-openai-codex-oss:27188e2ee841c97e",
     "source_id": "web-openai-codex-oss",
     "source_name": "OpenAI Codex for Open Source Program",
@@ -86,17 +97,6 @@
     "url": "https://render.com/pricing",
     "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
     "published_at": "2026-12-27T11:59:37Z"
-  },
-  {
-    "id": "web-render-pricing:16ab0e7e3c09de95",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
-    "published_at": "2026-12-27T05:28:36Z"
   },
   {
     "id": "web-anthropic-pricing:3646e84a59d87a97",
