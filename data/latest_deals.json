@@ -11,6 +11,50 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-neon-pricing:7e4db1ab37aadd26",
+    "source_id": "web-neon-pricing",
+    "source_name": "Neon Postgres Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Neon Postgres Official Pricing & Free Tier",
+    "url": "https://neon.com/pricing",
+    "summary": "新增: Moving a large database? Get migration help ; Migration Assistance ; Large production databases | 移除: The Free plan is permanent, not a trial, and doesn't require a credit card. Most limits are per proj ; If a project uses up its 100 CU-hours or 5 GB of ne",
+    "published_at": "2026-12-30T07:05:29Z"
+  },
+  {
+    "id": "web-render-pricing:ebbe990e7192b39a",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
+    "published_at": "2026-12-30T07:05:28Z"
+  },
+  {
+    "id": "web-cloudflare-r2-pricing:9edafc790a9bc20d",
+    "source_id": "web-cloudflare-r2-pricing",
+    "source_name": "Cloudflare R2 Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Cloudflare R2 Official Pricing & Free Tier",
+    "url": "https://developers.cloudflare.com/r2/pricing/",
+    "summary": "新增: Last updated Dec 30, 2026|Copy as Markdown|View as Markdown|Agent setup ; Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-month ((1 GB × ; If a user writes 1,000 objects in R2 Infrequent Access storage with an average ",
+    "published_at": "2026-12-30T07:05:26Z"
+  },
+  {
+    "id": "web-gemini-api-pricing:08543a347dfa4031",
+    "source_id": "web-gemini-api-pricing",
+    "source_name": "Google Gemini API Official Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: Google Gemini API Official Pricing",
+    "url": "https://aistudio.google.com/docs/pricing.md",
+    "summary": "新增: 5,000 free search queries per month (shared across all Gemini 3 and newer models), ; then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) ; query performed. See [Counting billed search | 移除: 5,000 free search",
+    "published_at": "2026-12-30T07:05:22Z"
+  },
+  {
     "id": "web-render-pricing:16ab0e7e3c09de95",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
@@ -86,17 +130,6 @@
     "url": "https://supabase.com/pricing",
     "summary": "新增: 116.5K | 移除: 116.3K",
     "published_at": "2026-12-28T09:39:46Z"
-  },
-  {
-    "id": "web-render-pricing:ebbe990e7192b39a",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
-    "published_at": "2026-12-27T11:59:37Z"
   },
   {
     "id": "web-anthropic-pricing:3646e84a59d87a97",

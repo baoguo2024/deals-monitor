@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 00:21:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:05:31 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,38 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Neon Postgres Official Pricing &amp; Free Tier</title>
+      <link>https://neon.com/pricing</link>
+      <guid isPermaLink="false">web-neon-pricing:7e4db1ab37aadd26</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Neon Postgres Official Pricing &amp; Free Tier: 新增: Moving a large database? Get migration help ; Migration Assistance ; Large production databases | 移除: The Free plan is permanent, not a trial, and doesn't require a credit card. Most limits are per proj ; If a project uses up its 100 CU-hours or 5 GB of ne</description>
+      <pubDate>2026-12-30T07:05:29Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
+      <link>https://render.com/pricing</link>
+      <guid isPermaLink="false">web-render-pricing:ebbe990e7192b39a</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Render Official Pricing &amp; Free Tier: 新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; </description>
+      <pubDate>2026-12-30T07:05:28Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Cloudflare R2 Official Pricing &amp; Free Tier</title>
+      <link>https://developers.cloudflare.com/r2/pricing/</link>
+      <guid isPermaLink="false">web-cloudflare-r2-pricing:9edafc790a9bc20d</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Cloudflare R2 Official Pricing &amp; Free Tier: 新增: Last updated Dec 30, 2026|Copy as Markdown|View as Markdown|Agent setup ; Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-month ((1 GB × ; If a user writes 1,000 objects in R2 Infrequent Access storage with an average </description>
+      <pubDate>2026-12-30T07:05:26Z</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: Google Gemini API Official Pricing</title>
+      <link>https://aistudio.google.com/docs/pricing.md</link>
+      <guid isPermaLink="false">web-gemini-api-pricing:08543a347dfa4031</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>Google Gemini API Official Pricing: 新增: 5,000 free search queries per month (shared across all Gemini 3 and newer models), ; then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) ; query performed. See [Counting billed search | 移除: 5,000 free search</description>
+      <pubDate>2026-12-30T07:05:22Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
@@ -68,14 +100,6 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>Supabase Official Pricing &amp; Free Tier: 新增: 116.5K | 移除: 116.3K</description>
       <pubDate>2026-12-28T09:39:46Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
-      <link>https://render.com/pricing</link>
-      <guid isPermaLink="false">web-render-pricing:ebbe990e7192b39a</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Render Official Pricing &amp; Free Tier: 新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; </description>
-      <pubDate>2026-12-27T11:59:37Z</pubDate>
     </item>
     <item>
       <title>[AI Pricing &amp; Limits] Page updated: Anthropic Claude Official API Pricing</title>
