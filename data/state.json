@@ -6469,11 +6469,11 @@
       ]
     },
     "web-neon-pricing": {
-      "hash": "7e4db1ab37aadd265daa20dc946e413671faec0229c33d197b8e785a8fb95722",
-      "checked_at": "2026-12-30T07:05:29Z",
+      "hash": "145ba08a09708029a66ba887149864f47b283f2beba4af92c2d47ec71cde83b3",
+      "checked_at": "2026-12-30T21:12:22Z",
       "lines": [
         "Skip to main content",
-        "Neon Realtime now supports query-driven sync: build live views over large datasets without loading it all upfront",
+        "Skip the dashboards: let your agent debug your entire Neon backend",
         "Neon",
         "Product",
         "Solutions",

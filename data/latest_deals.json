@@ -11,6 +11,17 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-neon-pricing:145ba08a09708029",
+    "source_id": "web-neon-pricing",
+    "source_name": "Neon Postgres Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Neon Postgres Official Pricing & Free Tier",
+    "url": "https://neon.com/pricing",
+    "summary": "新增: Skip the dashboards: let your agent debug your entire Neon backend | 移除: Neon Realtime now supports query-driven sync: build live views over large datasets without loading i",
+    "published_at": "2026-12-30T21:12:22Z"
+  },
+  {
     "id": "web-render-pricing:16ab0e7e3c09de95",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
