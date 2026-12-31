@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-render-pricing:ebbe990e7192b39a",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: All Systems Operational | 移除: Minor Service Outage",
+    "published_at": "2026-12-31T22:48:03Z"
+  },
+  {
+    "id": "web-xai-models:7b5676d067cccf02",
+    "source_id": "web-xai-models",
+    "source_name": "xAI Grok Official Models & Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: xAI Grok Official Models & Pricing",
+    "url": "https://docs.x.ai/docs/models",
+    "summary": "新增: Grok 5Beta ; Create API keyMeet Grok 5 ; Grok 5 | 移除: Grok 4.7Latest ; Create API keyMeet grok-4.7 ; Grok 4.7",
+    "published_at": "2026-12-31T22:48:02Z"
+  },
+  {
     "id": "web-openai-codex-oss:c43b061fa2d737eb",
     "source_id": "web-openai-codex-oss",
     "source_name": "OpenAI Codex for Open Source Program",
@@ -88,17 +110,6 @@
     "published_at": "2026-12-30T07:05:29Z"
   },
   {
-    "id": "web-render-pricing:ebbe990e7192b39a",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; ",
-    "published_at": "2026-12-30T07:05:28Z"
-  },
-  {
     "id": "web-cloudflare-r2-pricing:9edafc790a9bc20d",
     "source_id": "web-cloudflare-r2-pricing",
     "source_name": "Cloudflare R2 Official Pricing & Free Tier",
@@ -119,6 +130,17 @@
     "url": "https://aistudio.google.com/docs/pricing.md",
     "summary": "新增: 5,000 free search queries per month (shared across all Gemini 3 and newer models), ; then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) ; query performed. See [Counting billed search | 移除: 5,000 free search",
     "published_at": "2026-12-30T07:05:22Z"
+  },
+  {
+    "id": "rss-huggingface-blog:bd9980bea6647d2d",
+    "source_id": "rss-huggingface-blog",
+    "source_name": "Hugging Face Official Blog",
+    "category": "Official AI Releases",
+    "origin": "first-party",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "summary": "From Hugging Face Official Blog",
+    "published_at": "2026-12-30T00:00:00Z"
   },
   {
     "id": "web-openai-codex-oss:27188e2ee841c97e",
