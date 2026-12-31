@@ -11,6 +11,28 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-openai-codex-oss:c43b061fa2d737eb",
+    "source_id": "web-openai-codex-oss",
+    "source_name": "OpenAI Codex for Open Source Program",
+    "category": "OSS Maintainer Perks",
+    "origin": "first-party",
+    "title": "Page updated: OpenAI Codex for Open Source Program",
+    "url": "https://developers.openai.com/community/codex-for-oss",
+    "summary": "新增: OpenAI Researcher API | 移除: Commerce Partner Playbook",
+    "published_at": "2026-12-31T17:28:08Z"
+  },
+  {
+    "id": "web-supabase-pricing:06617d446cd46d60",
+    "source_id": "web-supabase-pricing",
+    "source_name": "Supabase Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Supabase Official Pricing & Free Tier",
+    "url": "https://supabase.com/pricing",
+    "summary": "新增: 116.7K | 移除: 116.6K",
+    "published_at": "2026-12-31T17:28:07Z"
+  },
+  {
     "id": "web-render-pricing:fd391b8f5568e85a",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",

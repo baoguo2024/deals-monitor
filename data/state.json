@@ -1735,8 +1735,8 @@
       ]
     },
     "web-openai-codex-oss": {
-      "hash": "7dacf9d020656cfc9325a127c02258528d1ae55766865000ecfede02bd471df8",
-      "checked_at": "2026-12-31T01:53:44Z",
+      "hash": "c43b061fa2d737eb6b6f17badf2eb2769c79b0541dace5b70b5f3c537b5df1fd",
+      "checked_at": "2026-12-31T17:28:08Z",
       "lines": [
         "For the complete documentation index, see",
         "llms.txt. Markdown versions of",
@@ -2035,6 +2035,7 @@
         "Your data",
         "Data residency",
         "Private Safety Processing",
+        "OpenAI Researcher API",
         "Permissions",
         "Infrastructure and access",
         "Terraform provider",
@@ -2136,8 +2137,7 @@
         "Errors and recovery",
         "Preview limitations",
         "Home",
-        "Partner Playbook Overview",
-        "Commerce Partner Playbook"
+        "Partner Playbook Overview"
       ]
     },
     "web-anthropic-pricing": {
@@ -6063,8 +6063,8 @@
       ]
     },
     "web-supabase-pricing": {
-      "hash": "22f6fae79ca8522fbf017acecf9b1bf9f8555345a2fa3260c1e0009017846b25",
-      "checked_at": "2026-12-29T19:02:13Z",
+      "hash": "06617d446cd46d60074d26a8f3ac896c8af26552ea577cd826846c3186656a16",
+      "checked_at": "2026-12-31T17:28:07Z",
       "lines": [
         "Skip to content",
         "Product",
@@ -6073,7 +6073,7 @@
         "Pricing",
         "Docs",
         "Blog",
-        "116.6K",
+        "116.7K",
         "Sign inStart your project",
         "DashboardOpen menu",
         "Main menu",
