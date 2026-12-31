@@ -11,6 +11,17 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-openai-codex-oss:7dacf9d020656cfc",
+    "source_id": "web-openai-codex-oss",
+    "source_name": "OpenAI Codex for Open Source Program",
+    "category": "OSS Maintainer Perks",
+    "origin": "first-party",
+    "title": "Page updated: OpenAI Codex for Open Source Program",
+    "url": "https://developers.openai.com/community/codex-for-oss",
+    "summary": "新增: For the complete documentation index, see ; llms.txt. Markdown versions of ; documentation pages are available by appending .md to the page | 移除: For the complete documentation index, see llms.txt. Markdown versions of documentation pages are ava ; .md to ",
+    "published_at": "2026-12-31T01:53:44Z"
+  },
+  {
     "id": "web-neon-pricing:145ba08a09708029",
     "source_id": "web-neon-pricing",
     "source_name": "Neon Postgres Official Pricing & Free Tier",

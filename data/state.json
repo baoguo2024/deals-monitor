@@ -1735,11 +1735,13 @@
       ]
     },
     "web-openai-codex-oss": {
-      "hash": "27188e2ee841c97e3487ff1876abb7acf4484c109b1699ab12c5219d73cd3d2c",
-      "checked_at": "2026-12-29T19:02:14Z",
+      "hash": "7dacf9d020656cfc9325a127c02258528d1ae55766865000ecfede02bd471df8",
+      "checked_at": "2026-12-31T01:53:44Z",
       "lines": [
-        "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending",
-        ".md to the page URL.",
+        "For the complete documentation index, see",
+        "llms.txt. Markdown versions of",
+        "documentation pages are available by appending .md to the page",
+        "URL.",
         "ChatGPT",
         "API Dashboard",
         "Try ChatGPT",
@@ -2135,9 +2137,7 @@
         "Preview limitations",
         "Home",
         "Partner Playbook Overview",
-        "Commerce Partner Playbook",
-        "Submit product feeds",
-        "Help ensure cloud browser access"
+        "Commerce Partner Playbook"
       ]
     },
     "web-anthropic-pricing": {
