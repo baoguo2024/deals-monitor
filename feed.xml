@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 22:48:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:50 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,46 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Turso SQLite Official Pricing &amp; Free Tier</title>
+      <link>https://turso.tech/pricing</link>
+      <guid isPermaLink="false">web-turso-pricing:91e2004a0377e08d</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Turso SQLite Official Pricing &amp; Free Tier: 新增: © Turso 2027 | 移除: © Turso 2026</description>
+      <pubDate>2027-01-01T03:42:50Z</pubDate>
+    </item>
+    <item>
+      <title>[OSS Maintainer Perks] Page updated: GitHub Official Plans &amp; Free Tier</title>
+      <link>https://docs.github.com/en/get-started/learning-about-github/githubs-plans</link>
+      <guid isPermaLink="false">web-github-pricing:15cbecef7db71a25</guid>
+      <category>OSS Maintainer Perks</category>
+      <description>GitHub Official Plans &amp; Free Tier: 新增: GitHub Inc. © 2027TermsPrivacyStatusPricing | 移除: GitHub Inc. © 2026TermsPrivacyStatusPricing</description>
+      <pubDate>2027-01-01T03:42:50Z</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
+      <link>https://render.com/pricing</link>
+      <guid isPermaLink="false">web-render-pricing:16ab0e7e3c09de95</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Render Official Pricing &amp; Free Tier: 新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;</description>
+      <pubDate>2027-01-01T03:42:49Z</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: OpenCode Go Pricing &amp; Free Models</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">web-opencode-go:b06c534d18aefcff</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>OpenCode Go Pricing &amp; Free Models: 新增: Jev 1.16 ; $0.042 ; 0 days | 移除: Jev 1.16 (50% off) ; $0.042 $0.021 ; Jev 1.16: The 50% discount applies through December 31, 2026.</description>
+      <pubDate>2027-01-01T03:42:48Z</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: DeepSeek Official API Pricing</title>
+      <link>https://api-docs.deepseek.com/quick_start/pricing</link>
+      <guid isPermaLink="false">web-deepseek-pricing:99996b542f33a396</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>DeepSeek Official API Pricing: 新增: Copyright © 2027 DeepSeek, Inc. | 移除: Copyright © 2026 DeepSeek, Inc.</description>
+      <pubDate>2027-01-01T03:42:47Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
@@ -68,14 +108,6 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>Neon Postgres Official Pricing &amp; Free Tier: 新增: Skip the dashboards: let your agent debug your entire Neon backend | 移除: Neon Realtime now supports query-driven sync: build live views over large datasets without loading i</description>
       <pubDate>2026-12-30T21:12:22Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
-      <link>https://render.com/pricing</link>
-      <guid isPermaLink="false">web-render-pricing:16ab0e7e3c09de95</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Render Official Pricing &amp; Free Tier: 新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;</description>
-      <pubDate>2026-12-30T14:59:32Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Neon Postgres Official Pricing &amp; Free Tier</title>
@@ -372,22 +404,6 @@
       <category>Free AI APIs</category>
       <description>OpenRouter Official Models API (Free Tier): Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0</description>
       <pubDate>2026-12-15T23:07:58Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Free Model: Recursive: Flint Latest (free)</title>
-      <link>https://openrouter.ai/~recursive/flint-latest</link>
-      <guid isPermaLink="false">api-openrouter-free:~recursive/flint-latest:free</guid>
-      <category>Free AI APIs</category>
-      <description>OpenRouter Official Models API (Free Tier): Model ID: ~recursive/flint-latest:free · 262K context · Prompt $0 / Completion $0</description>
-      <pubDate>2026-12-02T23:07:27Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Free Model: Recursive: Flint 1.1 (free)</title>
-      <link>https://openrouter.ai/recursive/flint-v1.1</link>
-      <guid isPermaLink="false">api-openrouter-free:recursive/flint-v1.1:free</guid>
-      <category>Free AI APIs</category>
-      <description>OpenRouter Official Models API (Free Tier): Model ID: recursive/flint-v1.1:free · 262K context · Prompt $0 / Completion $0</description>
-      <pubDate>2026-12-02T21:54:25Z</pubDate>
     </item>
   </channel>
 </rss>

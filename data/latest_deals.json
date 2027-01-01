@@ -11,6 +11,61 @@
     "published_at": "Thu, 24 Dec 2026 19:35:18 +0000"
   },
   {
+    "id": "web-turso-pricing:91e2004a0377e08d",
+    "source_id": "web-turso-pricing",
+    "source_name": "Turso SQLite Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Turso SQLite Official Pricing & Free Tier",
+    "url": "https://turso.tech/pricing",
+    "summary": "新增: © Turso 2027 | 移除: © Turso 2026",
+    "published_at": "2027-01-01T03:42:50Z"
+  },
+  {
+    "id": "web-github-pricing:15cbecef7db71a25",
+    "source_id": "web-github-pricing",
+    "source_name": "GitHub Official Plans & Free Tier",
+    "category": "OSS Maintainer Perks",
+    "origin": "first-party",
+    "title": "Page updated: GitHub Official Plans & Free Tier",
+    "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+    "summary": "新增: GitHub Inc. © 2027TermsPrivacyStatusPricing | 移除: GitHub Inc. © 2026TermsPrivacyStatusPricing",
+    "published_at": "2027-01-01T03:42:50Z"
+  },
+  {
+    "id": "web-render-pricing:16ab0e7e3c09de95",
+    "source_id": "web-render-pricing",
+    "source_name": "Render Official Pricing & Free Tier",
+    "category": "Cloud & Dev Free Tiers",
+    "origin": "first-party",
+    "title": "Page updated: Render Official Pricing & Free Tier",
+    "url": "https://render.com/pricing",
+    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
+    "published_at": "2027-01-01T03:42:49Z"
+  },
+  {
+    "id": "web-opencode-go:b06c534d18aefcff",
+    "source_id": "web-opencode-go",
+    "source_name": "OpenCode Go Pricing & Free Models",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: OpenCode Go Pricing & Free Models",
+    "url": "https://opencode.ai/docs/console/go/",
+    "summary": "新增: Jev 1.16 ; $0.042 ; 0 days | 移除: Jev 1.16 (50% off) ; $0.042 $0.021 ; Jev 1.16: The 50% discount applies through December 31, 2026.",
+    "published_at": "2027-01-01T03:42:48Z"
+  },
+  {
+    "id": "web-deepseek-pricing:99996b542f33a396",
+    "source_id": "web-deepseek-pricing",
+    "source_name": "DeepSeek Official API Pricing",
+    "category": "AI Pricing & Limits",
+    "origin": "first-party",
+    "title": "Page updated: DeepSeek Official API Pricing",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "summary": "新增: Copyright © 2027 DeepSeek, Inc. | 移除: Copyright © 2026 DeepSeek, Inc.",
+    "published_at": "2027-01-01T03:42:47Z"
+  },
+  {
     "id": "web-render-pricing:ebbe990e7192b39a",
     "source_id": "web-render-pricing",
     "source_name": "Render Official Pricing & Free Tier",
@@ -86,17 +141,6 @@
     "url": "https://neon.com/pricing",
     "summary": "新增: Skip the dashboards: let your agent debug your entire Neon backend | 移除: Neon Realtime now supports query-driven sync: build live views over large datasets without loading i",
     "published_at": "2026-12-30T21:12:22Z"
-  },
-  {
-    "id": "web-render-pricing:16ab0e7e3c09de95",
-    "source_id": "web-render-pricing",
-    "source_name": "Render Official Pricing & Free Tier",
-    "category": "Cloud & Dev Free Tiers",
-    "origin": "first-party",
-    "title": "Page updated: Render Official Pricing & Free Tier",
-    "url": "https://render.com/pricing",
-    "summary": "新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;",
-    "published_at": "2026-12-30T14:59:32Z"
   },
   {
     "id": "web-neon-pricing:7e4db1ab37aadd26",
