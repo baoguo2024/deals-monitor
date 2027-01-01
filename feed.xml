@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 03:42:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:31:45 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,22 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
+      <link>https://render.com/pricing</link>
+      <guid isPermaLink="false">web-render-pricing:ebbe990e7192b39a</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Render Official Pricing &amp; Free Tier: 新增: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ; $0 | 移除: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; </description>
+      <pubDate>2027-01-01T12:31:43Z</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: OpenCode Go Pricing &amp; Free Models</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">web-opencode-go:9eb0a71d1b24f36c</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>OpenCode Go Pricing &amp; Free Models: 页面内容发生更新</description>
+      <pubDate>2027-01-01T12:31:42Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Turso SQLite Official Pricing &amp; Free Tier</title>
@@ -52,14 +68,6 @@
       <category>AI Pricing &amp; Limits</category>
       <description>DeepSeek Official API Pricing: 新增: Copyright © 2027 DeepSeek, Inc. | 移除: Copyright © 2026 DeepSeek, Inc.</description>
       <pubDate>2027-01-01T03:42:47Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
-      <link>https://render.com/pricing</link>
-      <guid isPermaLink="false">web-render-pricing:ebbe990e7192b39a</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Render Official Pricing &amp; Free Tier: 新增: All Systems Operational | 移除: Minor Service Outage</description>
-      <pubDate>2026-12-31T22:48:03Z</pubDate>
     </item>
     <item>
       <title>[AI Pricing &amp; Limits] Page updated: xAI Grok Official Models &amp; Pricing</title>
@@ -396,14 +404,6 @@
       <category>Official AI Releases</category>
       <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
       <pubDate>2026-12-17T00:00:00Z</pubDate>
-    </item>
-    <item>
-      <title>[Free AI APIs] Free Model: Google: Lyria 4</title>
-      <link>https://openrouter.ai/google/lyria-4</link>
-      <guid isPermaLink="false">api-openrouter-free:google/lyria-4</guid>
-      <category>Free AI APIs</category>
-      <description>OpenRouter Official Models API (Free Tier): Model ID: google/lyria-4 · 1048K context · Prompt $0 / Completion $0</description>
-      <pubDate>2026-12-15T23:07:58Z</pubDate>
     </item>
   </channel>
 </rss>
