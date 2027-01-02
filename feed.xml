@@ -4,7 +4,7 @@
     <title>Deals Monitor — 100% First-Party AI, Cloud &amp; Pricing Radar</title>
     <link>https://baoguo2024.github.io/deals-monitor/</link>
     <description>100% first-party open-source radar tracking official free LLM APIs, cloud free tiers, App Store prices, and pricing page diffs.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 01:30:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:20:39 +0000</lastBuildDate>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Automations cron trigger and more in Copilot for JetBrains</title>
       <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
@@ -12,6 +12,22 @@
       <category>Cloud &amp; Dev Free Tiers</category>
       <description>GitHub Official Changelog: This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation</description>
       <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
+      <link>https://render.com/pricing</link>
+      <guid isPermaLink="false">web-render-pricing:16ab0e7e3c09de95</guid>
+      <category>Cloud &amp; Dev Free Tiers</category>
+      <description>Render Official Pricing &amp; Free Tier: 新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;</description>
+      <pubDate>2027-01-02T08:20:36Z</pubDate>
+    </item>
+    <item>
+      <title>[AI Pricing &amp; Limits] Page updated: OpenCode Go Pricing &amp; Free Models</title>
+      <link>https://opencode.ai/docs/console/go/</link>
+      <guid isPermaLink="false">web-opencode-go:1a1b28fdf830a447</guid>
+      <category>AI Pricing &amp; Limits</category>
+      <description>OpenCode Go Pricing &amp; Free Models: 新增: Latest ; LatestV1 | 移除: V1 ; 0 days</description>
+      <pubDate>2027-01-02T08:20:35Z</pubDate>
     </item>
     <item>
       <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
@@ -44,14 +60,6 @@
       <category>OSS Maintainer Perks</category>
       <description>GitHub Official Plans &amp; Free Tier: 新增: GitHub Inc. © 2027TermsPrivacyStatusPricing | 移除: GitHub Inc. © 2026TermsPrivacyStatusPricing</description>
       <pubDate>2027-01-01T03:42:50Z</pubDate>
-    </item>
-    <item>
-      <title>[Cloud &amp; Dev Free Tiers] Page updated: Render Official Pricing &amp; Free Tier</title>
-      <link>https://render.com/pricing</link>
-      <guid isPermaLink="false">web-render-pricing:16ab0e7e3c09de95</guid>
-      <category>Cloud &amp; Dev Free Tiers</category>
-      <description>Render Official Pricing &amp; Free Tier: 新增: Plan Details and Features Prompt ; Predictable pricing that scales with you. ; Pro | 移除: Predictable pricing that scales with you.Predictable pricing that scales with you. ; One flat price for your workspace. Compute is billed per service, by the second. ;</description>
-      <pubDate>2027-01-01T03:42:49Z</pubDate>
     </item>
     <item>
       <title>[AI Pricing &amp; Limits] Page updated: OpenCode Go Pricing &amp; Free Models</title>
@@ -396,14 +404,6 @@
       <category>Official AI Releases</category>
       <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
       <pubDate>2026-12-17T17:52:43Z</pubDate>
-    </item>
-    <item>
-      <title>[Official AI Releases] Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-      <guid isPermaLink="false">rss-huggingface-blog:995fb32450b59999</guid>
-      <category>Official AI Releases</category>
-      <description>Hugging Face Official Blog: From Hugging Face Official Blog</description>
-      <pubDate>2026-12-17T00:00:00Z</pubDate>
     </item>
   </channel>
 </rss>
